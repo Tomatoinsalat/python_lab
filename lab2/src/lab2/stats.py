@@ -13,6 +13,16 @@ class StationStats:
             self._sum = value
             self._count = 1
 
+    @classmethod
+    def from_values(cls, values: list[float]) -> "StationStats":
+        obj = cls()
+        if values:
+            obj._min = min(values)
+            obj._max = max(values)
+            obj._sum = sum(values)
+            obj._count = len(values)
+        return obj
+
     def update(self, value: float) -> None:
         if value < self._min:
             self._min = value

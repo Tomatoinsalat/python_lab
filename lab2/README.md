@@ -85,6 +85,59 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
     38                                           
     39         1    2032000.0 2.03e+06      0.0      output = [f"{key.decode('utf-8')};{stations[key]}\n" for key in sorted(stations)]
     40         1      48000.0  48000.0      0.0      sys.stdout.write("".join(output))
+
+--------------v3-------------
+Timer unit: 1e-09 s
+
+Total time: 4.23908 s
+File: /Users/user/Documents/python_lab/lab2/src/lab2/main.py
+Function: main at line 19
+
+Line #      Hits         Time  Per Hit   % Time  Line Contents
+==============================================================
+    19                                           def main() -> None:
+    20         1       3000.0   3000.0      0.0      if len(sys.argv) < 2:
+    21                                                   sys.exit(1)
+    22                                           
+    23         1          0.0      0.0      0.0      stations: dict[bytes, StationStats] = {}
+    24         1       1000.0   1000.0      0.0      buckets: dict[bytes, list[float]] = {}
+    25         1          0.0      0.0      0.0      appends: dict[bytes, Callable[[float], None]] = {}
+    26         1    6009000.0 6.01e+06      0.1      temp_map = build_temp_map()
+    27         1       8000.0   8000.0      0.0      from_values = StationStats.from_values
+    28         1       3000.0   3000.0      0.0      file_path = sys.argv[1]
+    29                                           
+    30         1       1000.0   1000.0      0.0      try:
+    31         2     151000.0  75500.0      0.0          with open(file_path, "rb", buffering=4 * 1024 * 1024) as file:
+    32         1       2000.0   2000.0      0.0              readlines = file.readlines
+    33         3       3000.0   1000.0      0.0              while True:
+    34         3  119305000.0 3.98e+07      2.8                  lines = readlines(CHUNK_BYTES)
+    35         3      10000.0   3333.3      0.0                  if not lines:
+    36         1          0.0      0.0      0.0                      break
+    37   1000002  579852000.0    579.9     13.7                  for line in lines:
+    38   1000000  875848000.0    875.8     20.7                      name, degrees = line.split(b";")
+    39   1000000  938415000.0    938.4     22.1                      val = temp_map[degrees]
+    40   1000000  586901000.0    586.9     13.8                      try:
+    41   1000000 1047200000.0   1047.2     24.7                          appends[name](val)
+    42       411     333000.0    810.2      0.0                      except KeyError:
+    43       411     257000.0    625.3      0.0                          lst = [val]
+    44       411     358000.0    871.0      0.0                          buckets[name] = lst
+    45       411   16540000.0  40243.3      0.4                          appends[name] = lst.append
+    46                                           
+    47       824     737000.0    894.4      0.0                  for name, vals in buckets.items():
+    48       822     472000.0    574.2      0.0                      if not vals:
+    49                                                                   continue
+    50       822   57026000.0  69374.7      1.3                      chunk_stats = from_values(vals)
+    51       822    3798000.0   4620.4      0.1                      vals.clear()
+    52       822     784000.0    953.8      0.0                      existing = stations.get(name)
+    53       822     434000.0    528.0      0.0                      if existing is None:
+    54       411     407000.0    990.3      0.0                          stations[name] = chunk_stats
+    55                                                               else:
+    56       411    1612000.0   3922.1      0.0                          existing.merge(chunk_stats)
+    57                                               except OSError:
+    58                                                   sys.exit(1)
+    59                                           
+    60         1    2565000.0 2.56e+06      0.1      output = [f"{key.decode('utf-8')};{stations[key]}\n" for key in sorted(stations)]
+    61         1      45000.0  45000.0      0.0      sys.stdout.write("".join(output))
 ```
 
 | Версия | Что изменил | 10m | 100m |
@@ -92,3 +145,6 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 | v0 | базовый вариант с классом StationStats | 6.14 с | 58.72 с |
 | v1 | `__slots__`, `stations.get`, буфер 4 МБ, `stdout.write` | 6.02 с | 58.64 с |
 | v2 | словарь температур `temp_map` вместо `float()` | 5.98 с | 60.76 с |
+| v3 | чтение чанками по 8 МБ, `from_values` (`min`/`max`/`sum`/`len`) + `merge()` | 5.89 с | 54.83 с |
+
+Время замерял командой `time uv run lab2 data/measurements_100m.txt > /dev/null` (и аналогично для остальных версий и 10m). В v1 и v2 время на 100m почти не изменилось (v2 на 100m даже чуть просела, потому что `float()` на C и так быстрый, а поиск по словарю дает свои накладные расходы, и `update()` все равно вызывается 100 млн раз). Лучший прирост дала v3 (58.72 -> 54.83 с на 100m): вместо вызова `update()` на каждой строке значения собираются по чанкам и считаются встроенными `min`/`max`/`sum`/`len` с объединением через `merge()`.

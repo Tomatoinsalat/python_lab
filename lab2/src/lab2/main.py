@@ -1,7 +1,10 @@
 import logging
 import sys
+from collections.abc import Callable
 
 from .stats import StationStats
+
+CHUNK_BYTES = 8 * 1024 * 1024
 
 
 def build_temp_map() -> dict[bytes, float]:
@@ -22,21 +25,39 @@ def main() -> None:
         sys.exit(1)
 
     stations: dict[bytes, StationStats] = {}
-    get_station = stations.get
+    buckets: dict[bytes, list[float]] = {}
+    appends: dict[bytes, Callable[[float], None]] = {}
     temp_map = build_temp_map()
+    from_values = StationStats.from_values
     file_path = sys.argv[1]
 
     try:
         with open(file_path, "rb", buffering=4 * 1024 * 1024) as file:
-            for line in file:
-                name, degrees = line.split(b";")
-                val = temp_map[degrees]
+            readlines = file.readlines
+            while True:
+                lines = readlines(CHUNK_BYTES)
+                if not lines:
+                    break
+                for line in lines:
+                    name, degrees = line.split(b";")
+                    val = temp_map[degrees]
+                    try:
+                        appends[name](val)
+                    except KeyError:
+                        lst = [val]
+                        buckets[name] = lst
+                        appends[name] = lst.append
 
-                st = get_station(name)
-                if st is None:
-                    stations[name] = StationStats(val)
-                else:
-                    st.update(val)
+                for name, vals in buckets.items():
+                    if not vals:
+                        continue
+                    chunk_stats = from_values(vals)
+                    vals.clear()
+                    existing = stations.get(name)
+                    if existing is None:
+                        stations[name] = chunk_stats
+                    else:
+                        existing.merge(chunk_stats)
     except OSError as e:
         logging.error("Failed to open file '%s': %s", file_path, e)
         sys.exit(1)
