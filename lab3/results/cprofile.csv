@@ -1,0 +1,87 @@
+version,func,ncalls,tottime,cumtime
+v0_lab1,main,1,9.772751,12.99388
+v0_lab1,<method 'split' of 'bytes' objects>,10000000,3.220309,3.220309
+v0_lab1,<built-in method builtins.print>,411,0.000403,0.000403
+v0_lab1,<method 'decode' of 'bytes' objects>,411,0.000175,0.000175
+v0_lab1,<built-in method _io.open>,1,0.00012,0.00012
+v0_lab1,<built-in method builtins.sorted>,1,9.8e-05,9.8e-05
+v0_lab1,<module>,1,6.5e-05,12.993945
+v0_lab1,<method 'disable' of '_lsprof.Profiler' objects>,1,3e-05,3e-05
+v0_lab1,<method '__exit__' of '_io._IOBase' objects>,1,2e-05,2e-05
+v0_lab1,<built-in method builtins.exec>,1,7e-06,12.993952
+v0_lab1,<built-in method builtins.len>,1,3e-06,3e-06
+v1_class,main,1,12.215315,18.951597
+v1_class,<method 'split' of 'bytes' objects>,10000000,3.525654,3.525654
+v1_class,update,9999589,3.208851,3.208851
+v1_class,<built-in method marshal.loads>,8,0.00189,0.00189
+v1_class,<built-in method builtins.__build_class__>,44,0.000989,0.00413
+v1_class,_parse,29,0.000848,0.002248
+v1_class,<built-in method posix.stat>,43,0.000813,0.000813
+v1_class,__repr__,411,0.000739,0.00094
+v1_class,<built-in method _io.open_code>,8,0.000615,0.000615
+v1_class,<method 'read' of '_io.BufferedReader' objects>,8,0.00054,0.00054
+v1_class,_optimize_charset,20,0.000503,0.000681
+v1_class,_compile_bytecode,8,0.000491,0.002395
+v1_class,<built-in method builtins.eval>,1,0.000433,0.000435
+v1_class,_compile,61,0.000431,0.001479
+v1_class,<built-in method builtins.print>,411,0.000293,0.000293
+v1_class,find_spec,22,0.000256,0.001292
+v1_class,get,431,0.000207,0.000332
+v1_class,__getitem__,349,0.000201,0.000288
+v1_class,mean,411,0.000201,0.000201
+v1_class,<method 'append' of 'list' objects>,674,0.000179,0.000179
+v1_class,_path_join,119,0.000179,0.000296
+v1_class,<built-in method builtins.len>,661,0.000178,0.000206
+v1_class,namedtuple,1,0.000167,0.000638
+v1_class,_parse_sub,20,0.000164,0.002302
+v1_class,getwidth,74,0.000158,0.000204
+v2_slots,main,1,14.298206,25.52306
+v2_slots,<method 'split' of 'bytes' objects>,10000000,3.916811,3.916811
+v2_slots,update,9999589,3.673714,3.673714
+v2_slots,<method 'get' of 'dict' objects>,10000072,3.632802,3.632802
+v2_slots,<method 'read' of '_io.BufferedReader' objects>,8,0.005908,0.005908
+v2_slots,<built-in method marshal.loads>,8,0.002101,0.002101
+v2_slots,<built-in method builtins.__build_class__>,44,0.001025,0.005242
+v2_slots,_parse,29,0.00093,0.002516
+v2_slots,<built-in method posix.stat>,43,0.000861,0.000861
+v2_slots,__repr__,411,0.000716,0.000905
+v2_slots,<built-in method _io.open_code>,8,0.000708,0.000708
+v2_slots,_optimize_charset,20,0.000659,0.000986
+v2_slots,_compile,61,0.000543,0.001974
+v2_slots,_compile_bytecode,8,0.000511,0.002628
+v2_slots,find_spec,22,0.000311,0.00166
+v2_slots,getwidth,74,0.000269,0.000323
+v2_slots,<method 'append' of 'list' objects>,674,0.000258,0.000258
+v2_slots,__getitem__,349,0.000251,0.000348
+v2_slots,<built-in method builtins.len>,661,0.000235,0.000266
+v2_slots,get,431,0.000219,0.000368
+v2_slots,get_code,8,0.000203,0.010068
+v2_slots,_path_join,119,0.0002,0.000332
+v2_slots,__next,512,0.00019,0.00019
+v2_slots,mean,411,0.000188,0.000188
+v2_slots,_parse_sub,20,0.000168,0.002575
+v3_chunks,main,1,9.734163,17.467697
+v3_chunks,<method 'split' of 'bytes' objects>,10000000,3.735843,3.735843
+v3_chunks,<method 'append' of 'list' objects>,10000263,2.527752,2.527752
+v3_chunks,<method 'readlines' of '_io._IOBase' objects>,18,0.89629,0.89629
+v3_chunks,<built-in method builtins.max>,7019,0.210874,0.210904
+v3_chunks,<built-in method builtins.min>,7125,0.202715,0.202715
+v3_chunks,<built-in method builtins.sum>,6987,0.088078,0.088078
+v3_chunks,<method 'clear' of 'list' objects>,6987,0.030472,0.030472
+v3_chunks,from_values,6987,0.019521,0.530674
+v3_chunks,__init__,6987,0.007092,0.007092
+v3_chunks,merge,6576,0.004467,0.004467
+v3_chunks,<method 'get' of 'dict' objects>,7059,0.003878,0.003878
+v3_chunks,<method 'read' of '_io.BufferedReader' objects>,8,0.003351,0.003351
+v3_chunks,<built-in method builtins.len>,7648,0.002692,0.002723
+v3_chunks,<built-in method marshal.loads>,8,0.002165,0.002165
+v3_chunks,build_temp_map,1,0.001922,0.002464
+v3_chunks,<built-in method builtins.__build_class__>,44,0.001148,0.004806
+v3_chunks,__repr__,411,0.00082,0.001052
+v3_chunks,_parse,29,0.000802,0.00219
+v3_chunks,<built-in method posix.stat>,43,0.000765,0.000765
+v3_chunks,<built-in method _io.open_code>,8,0.000615,0.000615
+v3_chunks,<method '__exit__' of '_io._IOBase' objects>,9,0.000611,0.000611
+v3_chunks,_compile,61,0.000589,0.001969
+v3_chunks,<method 'encode' of 'str' objects>,2000,0.000543,0.000543
+v3_chunks,<module>,1,0.000536,17.486665
