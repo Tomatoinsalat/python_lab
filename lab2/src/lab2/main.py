@@ -12,24 +12,27 @@ def main() -> None:
         sys.exit(1)
 
     stations: dict[bytes, StationStats] = {}
+    get_station = stations.get
     file_path = sys.argv[1]
+    to_float = float
 
     try:
-        with open(file_path, "rb") as file:
+        with open(file_path, "rb", buffering=4 * 1024 * 1024) as file:
             for line in file:
                 name, degrees = line.split(b";")
-                val = float(degrees)
+                val = to_float(degrees)
 
-                try:
-                    stations[name].update(val)
-                except KeyError:
+                st = get_station(name)
+                if st is None:
                     stations[name] = StationStats(val)
+                else:
+                    st.update(val)
     except OSError as e:
         logging.error("Failed to open file '%s': %s", file_path, e)
         sys.exit(1)
 
-    for key in sorted(stations):
-        print(f"{key.decode('utf-8')};{stations[key]}")
+    output = [f"{key.decode('utf-8')};{stations[key]}\n" for key in sorted(stations)]
+    sys.stdout.write("".join(output))
 
 
 if __name__ == "__main__":

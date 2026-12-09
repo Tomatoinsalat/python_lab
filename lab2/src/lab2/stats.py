@@ -1,4 +1,6 @@
 class StationStats:
+    __slots__ = ("_min", "_max", "_sum", "_count")
+
     def __init__(self, value: float | None = None) -> None:
         if value is None:
             self._min = float("inf")
