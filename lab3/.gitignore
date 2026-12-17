@@ -1,7 +1,7 @@
-.DS_Store
+*.txt
+*.out
 .venv/
 __pycache__/
 *.pyc
 *.prof
-data/*.txt
-data/*.out
+.DS_Store
