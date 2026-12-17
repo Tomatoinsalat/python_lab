@@ -1,0 +1,5 @@
+method,ns_per_call
+"dict (plain list, v1-dict)",225.06
+"StationStats (no __slots__, v2-class)",157.2
+"StationStats (__slots__, v3-slots)",153.12
+dataclass,291.39

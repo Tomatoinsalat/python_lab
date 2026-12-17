@@ -1,0 +1,7 @@
+*.txt
+*.out
+.venv/
+__pycache__/
+*.pyc
+*.prof
+.DS_Store

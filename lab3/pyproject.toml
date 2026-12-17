@@ -1,0 +1,27 @@
+[project]
+name = "lab3"
+version = "0.1.0"
+description = "Performance analysis of 1BRC implementations in Python"
+readme = "README.md"
+authors = [
+    { name = "Tomatoinsalat" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+lab3 = "lab3:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "psutil>=7.2.2",
+    "seaborn>=0.13.2",
+    "tabulate>=0.10.0",
+]
