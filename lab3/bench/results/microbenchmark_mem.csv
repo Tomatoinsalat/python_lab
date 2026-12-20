@@ -1,0 +1,8 @@
+method,bytes_per_object,n_objects
+"list [min, sum, max, cnt]",96.80,50000
+"dict {'min','max','sum','count'}",192.64,50000
+"StationStats (inline, без вызова)",72.89,50000
+"StationStats (no __slots__, v2)",112.89,50000
+"StationStats (__slots__, v3)",72.89,50000
+dataclass,112.89,50000
+dataclass(slots=True),72.89,50000

@@ -1,6 +1,7 @@
 *.txt
 *.out
 .venv/
+.versions/
 __pycache__/
 *.pyc
 *.prof

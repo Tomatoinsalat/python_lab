@@ -1,98 +1,112 @@
+from __future__ import annotations
+
 import csv
-import os
 import subprocess
 import sys
 import time
+from pathlib import Path
 
 import psutil
 
-LAB3_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-if LAB3_ROOT not in sys.path:
-    sys.path.insert(0, LAB3_ROOT)
+LAB3_ROOT = Path(__file__).resolve().parent.parent
+if str(LAB3_ROOT) not in sys.path:
+    sys.path.insert(0, str(LAB3_ROOT))
 
-POLL_INTERVAL = 0.05
+from bench.versions import (
+    DATA_DIR,
+    RESULTS_DIR,
+    VERSION_BY_NAME,
+    ensure_versions,
+    make_utf8_env,
+    version_exec_spec,
+)
+
+POLL_INTERVAL = 0.025
+TARGET_VERSIONS = ["v1-dict", "v5-chunks"]
+DATA_PATH = DATA_DIR / "m10m.txt"
 
 
-def main() -> None:
-    if len(sys.argv) < 3:
-        print(
-            "Usage: python resources.py <version_main.py> <input_file.txt> [output_csv]",
-            file=sys.stderr,
-        )
-        sys.exit(1)
+def trace_version(version_name: str, data_path: Path) -> None:
+    spec = VERSION_BY_NAME[version_name]
+    mode, target, pypath = version_exec_spec(spec)
+    env = make_utf8_env(pypath)
+    cmd = [sys.executable, target, str(data_path)] if mode == "script" else [sys.executable, "-m", target, str(data_path)]
 
-    script = (
-        os.path.join(LAB3_ROOT, sys.argv[1])
-        if not os.path.isabs(sys.argv[1])
-        else sys.argv[1]
-    )
-    input_file = sys.argv[2]
-    output_csv = sys.argv[3] if len(sys.argv) > 3 else None
+    # Warmup run so OS page cache is hot
+    print(f"Warmup {version_name} on {data_path.name} ...", flush=True)
+    subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, env=env, check=True, timeout=600)
 
-    if output_csv is None:
-        vname = os.path.basename(os.path.dirname(script))
-        fname = os.path.splitext(os.path.basename(input_file))[0]
-        results_dir = os.path.join(LAB3_ROOT, "bench", "results")
-        os.makedirs(results_dir, exist_ok=True)
-        output_csv = os.path.join(results_dir, f"resources_{vname}_{fname}.csv")
-
-    proc = psutil.Popen(
-        [sys.executable, script, input_file],
-        stdout=subprocess.DEVNULL,
-        stderr=subprocess.DEVNULL,
-        env={**os.environ, "PYTHONPATH": LAB3_ROOT},
-    )
-
-    trace_rows = []
+    out_csv = RESULTS_DIR / f"resources_{version_name}_m10m.csv"
+    rows: list[dict[str, float | int]] = []
     t0 = time.perf_counter()
-
-    try:
-        proc.cpu_percent(interval=None)
-    except psutil.NoSuchProcess:
-        pass
+    proc = psutil.Popen(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, env=env)
 
     while proc.poll() is None:
         try:
-            cpu_percent = proc.cpu_percent(interval=None)
-            mem_info = proc.memory_info()
-            trace_rows.append(
+            try:
+                children = proc.children(recursive=True)
+            except psutil.Error:
+                children = []
+            # Exclude Windows uv/venv launcher stub when real Python runs as a child process
+            targets = children if children else [proc]
+            cpu_user = 0.0
+            cpu_sys = 0.0
+            rss = 0
+            for p in targets:
+                try:
+                    c = p.cpu_times()
+                    cpu_user += c.user
+                    cpu_sys += c.system
+                    rss += p.memory_info().rss
+                except psutil.Error:
+                    continue
+            if rss == 0:
+                time.sleep(POLL_INTERVAL)
+                continue
+            rows.append(
                 {
                     "t_s": time.perf_counter() - t0,
-                    "cpu_percent": cpu_percent,
-                    "rss_bytes": mem_info.rss,
+                    "cpu_user_s": cpu_user,
+                    "cpu_sys_s": cpu_sys,
+                    "cpu_s": cpu_user + cpu_sys,
+                    "rss_bytes": rss,
                 }
             )
-        except psutil.NoSuchProcess:
+        except psutil.Error:
             break
         time.sleep(POLL_INTERVAL)
 
-    try:
-        cpu_percent = proc.cpu_percent(interval=None)
-        mem_info = proc.memory_info()
-        trace_rows.append(
-            {
-                "t_s": time.perf_counter() - t0,
-                "cpu_percent": cpu_percent,
-                "rss_bytes": mem_info.rss,
-            }
-        )
-    except psutil.NoSuchProcess:
-        pass
+    rc = proc.wait()
+    if rc != 0:
+        raise RuntimeError(f"{version_name} exited with code {rc}")
 
-    proc.wait()
-
-    os.makedirs(os.path.dirname(output_csv), exist_ok=True)
-    with open(output_csv, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=["t_s", "cpu_percent", "rss_bytes"])
+    with open(out_csv, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=["t_s", "cpu_user_s", "cpu_sys_s", "cpu_s", "rss_bytes"])
         writer.writeheader()
-        writer.writerows(trace_rows)
+        for r in rows:
+            writer.writerow(
+                {
+                    "t_s": f"{r['t_s']:.6f}",
+                    "cpu_user_s": f"{r['cpu_user_s']:.6f}",
+                    "cpu_sys_s": f"{r['cpu_sys_s']:.6f}",
+                    "cpu_s": f"{r['cpu_s']:.6f}",
+                    "rss_bytes": int(r["rss_bytes"]),
+                }
+            )
 
-    total_t = trace_rows[-1]["t_s"] if trace_rows else 0.0
-    print(
-        f"Resources trace -> {output_csv} "
-        f"({len(trace_rows)} samples, {total_t:.3f}s total)",
-        flush=True,
-    )
+    total_t = rows[-1]["t_s"] if rows else 0.0
+    max_rss_mb = max((r["rss_bytes"] for r in rows), default=0) / (1024 * 1024)
+    print(f"  {out_csv.name}: {len(rows)} samples, {total_t:.3f}s, peak_rss={max_rss_mb:.1f} MB", flush=True)
+
+
+def main() -> None:
+    ensure_versions()
+    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    if not DATA_PATH.exists():
+        raise FileNotFoundError(f"Missing {DATA_PATH}. Run bench/bench.py first.")
+
+    for vname in TARGET_VERSIONS:
+        trace_version(vname, DATA_PATH)
 
 
 if __name__ == "__main__":

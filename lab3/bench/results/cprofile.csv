@@ -1,0 +1,1225 @@
+version,func,ncalls,tottime,cumtime,share_pct
+v1-dict,main.py:main,1,4.735739,6.107727,77.5362
+v1-dict,<method 'split' of 'bytes' objects>,10000000,1.371191,1.371191,22.4499
+v1-dict,<built-in method builtins.print>,411,0.000585,0.000585,0.0096
+v1-dict,<built-in method _io.open>,1,0.000062,0.000062,0.0010
+v1-dict,<method 'decode' of 'bytes' objects>,411,0.000061,0.000061,0.0010
+v1-dict,<built-in method builtins.sorted>,1,0.000050,0.000050,0.0008
+v1-dict,<method '__exit__' of '_io._IOBase' objects>,1,0.000039,0.000039,0.0006
+v1-dict,<module>,1,0.000025,6.107752,0.0004
+v1-dict,<method 'disable' of '_lsprof.Profiler' objects>,1,0.000019,0.000019,0.0003
+v1-dict,<built-in method builtins.exec>,1,0.000005,6.107757,0.0001
+v1-dict,<built-in method builtins.len>,1,0.000000,0.000000,0.0000
+v2-class,main.py:main,1,5.476168,8.171429,66.9040
+v2-class,<method 'split' of 'bytes' objects>,10000000,1.452387,1.452387,17.7443
+v2-class,stats.py:update,9999589,1.241543,1.241543,15.1683
+v2-class,<built-in method _io.open_code>,11,0.004302,0.004302,0.0526
+v2-class,<built-in method nt.stat>,59,0.001521,0.001521,0.0186
+v2-class,<built-in method marshal.loads>,11,0.001098,0.001098,0.0134
+v2-class,<frozen importlib._bootstrap_external>:_path_join,163,0.000641,0.000932,0.0078
+v2-class,<built-in method builtins.print>,411,0.000579,0.000579,0.0071
+v2-class,<method 'read' of '_io.BufferedReader' objects>,11,0.000433,0.000433,0.0053
+v2-class,<built-in method builtins.__build_class__>,44,0.000408,0.001886,0.0050
+v2-class,_compiler.py:_compile,61,0.000398,0.000958,0.0049
+v2-class,_parser.py:_parse,29,0.000362,0.000938,0.0044
+v2-class,stats.py:__repr__,411,0.000351,0.000465,0.0043
+v2-class,_compiler.py:_optimize_charset,20,0.000315,0.000396,0.0039
+v2-class,<module>,11,0.000239,8.171459,0.0029
+v2-class,<frozen importlib._bootstrap_external>:find_spec,42,0.000213,0.002548,0.0026
+v2-class,<method '__exit__' of '_io._IOBase' objects>,12,0.000154,0.000154,0.0019
+v2-class,<built-in method builtins.len>,1021,0.000120,0.000132,0.0015
+v2-class,stats.py:mean,411,0.000114,0.000114,0.0014
+v2-class,<method 'append' of 'list' objects>,868,0.000113,0.000113,0.0014
+v2-class,<built-in method builtins.exec>,12,0.000106,8.185102,0.0013
+v2-class,<frozen importlib._bootstrap_external>:get_code,11,0.000095,0.006702,0.0012
+v2-class,_parser.py:__getitem__,349,0.000091,0.000129,0.0011
+v2-class,_parser.py:get,431,0.000088,0.000143,0.0011
+v2-class,<built-in method nt.listdir>,1,0.000087,0.000087,0.0011
+v2-class,_parser.py:_parse_sub,20,0.000077,0.000968,0.0009
+v2-class,_parser.py:getwidth,74,0.000072,0.000091,0.0009
+v2-class,<method 'endswith' of 'str' objects>,553,0.000071,0.000071,0.0009
+v2-class,<method 'rstrip' of 'str' objects>,510,0.000069,0.000069,0.0008
+v2-class,<built-in method builtins.eval>,1,0.000068,0.000068,0.0008
+v2-class,_parser.py:__next,512,0.000067,0.000067,0.0008
+v2-class,<frozen importlib._bootstrap>:_find_spec,12,0.000066,0.002695,0.0008
+v2-class,<method 'startswith' of 'str' objects>,439,0.000064,0.000064,0.0008
+v2-class,<frozen importlib._bootstrap_external>:_get_spec,20,0.000063,0.002540,0.0008
+v2-class,<method 'decode' of 'bytes' objects>,411,0.000062,0.000062,0.0008
+v2-class,<frozen importlib._bootstrap>:_find_and_load,12,0.000059,0.013029,0.0007
+v2-class,<built-in method _io.open>,1,0.000058,0.000058,0.0007
+v2-class,<frozen importlib._bootstrap>:acquire,14,0.000058,0.000173,0.0007
+v2-class,<frozen importlib._bootstrap_external>:cache_from_source,21,0.000055,0.000315,0.0007
+v2-class,<built-in method builtins.isinstance>,470,0.000055,0.000055,0.0007
+v2-class,<built-in method builtins.sorted>,2,0.000053,0.000060,0.0006
+v2-class,__init__.py:namedtuple,1,0.000048,0.000128,0.0006
+v2-class,<method 'join' of 'str' objects>,187,0.000041,0.000042,0.0005
+v2-class,<frozen importlib._bootstrap_external>:get_data,11,0.000040,0.004895,0.0005
+v2-class,<frozen importlib._bootstrap>:_get_module_lock,14,0.000040,0.000059,0.0005
+v2-class,<frozen importlib._bootstrap>:_init_module_attrs,12,0.000040,0.000257,0.0005
+v2-class,stats.py:__init__,411,0.000039,0.000039,0.0005
+v2-class,__init__.py:_compile,4,0.000039,0.002142,0.0005
+v2-class,<frozen importlib._bootstrap_external>:_path_stat,59,0.000038,0.001558,0.0005
+v2-class,<frozen importlib._bootstrap>:__enter__,58,0.000038,0.000229,0.0005
+v2-class,<frozen importlib._bootstrap>:_load_unlocked,12,0.000036,0.012765,0.0004
+v2-class,<frozen importlib._bootstrap>:__init__,64,0.000032,0.000015,0.0004
+v2-class,_compiler.py:_mk_bitmap,6,0.000031,0.000036,0.0004
+v2-class,<frozen importlib._bootstrap>:_find_and_load_unlocked,12,0.000031,0.012981,0.0004
+v2-class,<frozen importlib._bootstrap_external>:spec_from_file_location,10,0.000031,0.000078,0.0004
+v2-class,<frozen importlib._bootstrap>:release,14,0.000027,0.000041,0.0003
+v2-class,<frozen importlib._bootstrap>:setdefault,14,0.000027,0.000065,0.0003
+v2-class,<frozen importlib._bootstrap_external>:_path_split,21,0.000026,0.000071,0.0003
+v2-class,__init__.py:__init__,14,0.000026,0.000021,0.0003
+v2-class,<frozen importlib._bootstrap>:_verbose_message,168,0.000025,0.000025,0.0003
+v2-class,<frozen importlib._bootstrap_external>:exec_module,10,0.000025,0.012725,0.0003
+v2-class,<frozen importlib._bootstrap_external>:_classify_pyc,11,0.000025,0.000043,0.0003
+v2-class,_parser.py:match,181,0.000025,0.000031,0.0003
+v2-class,_parser.py:__len__,131,0.000024,0.000035,0.0003
+v2-class,<frozen importlib._bootstrap>:module_from_spec,12,0.000023,0.000313,0.0003
+v2-class,<frozen importlib._bootstrap_external>:_compile_bytecode,11,0.000022,0.001127,0.0003
+v2-class,<built-in method builtins.max>,37,0.000022,0.000047,0.0003
+v2-class,<method 'rpartition' of 'str' objects>,81,0.000021,0.000021,0.0003
+v2-class,_parser.py:tell,76,0.000021,0.000029,0.0003
+v2-class,_parser.py:_escape,21,0.000020,0.000030,0.0002
+v2-class,<frozen importlib._bootstrap_external>:_unpack_uint32,33,0.000020,0.000031,0.0002
+v2-class,<frozen importlib._bootstrap>:__exit__,58,0.000020,0.000042,0.0002
+v2-class,threading.py:__init__,4,0.000020,0.000038,0.0002
+v2-class,<genexpr>,78,0.000020,0.000026,0.0002
+v2-class,_compiler.py:_compile_info,4,0.000019,0.000072,0.0002
+v2-class,<frozen importlib._bootstrap_external>:_path_isabs,11,0.000019,0.000041,0.0002
+v2-class,<method 'get' of 'dict' objects>,84,0.000019,0.000019,0.0002
+v2-class,<frozen runpy>:_get_module_details,1,0.000018,0.013558,0.0002
+v2-class,<frozen importlib._bootstrap>:__new__,14,0.000018,0.000025,0.0002
+v2-class,_compiler.py:compile,4,0.000018,0.002071,0.0002
+v2-class,_compiler.py:_compile_charset,20,0.000018,0.000029,0.0002
+v2-class,_parser.py:append,69,0.000018,0.000027,0.0002
+v2-class,<built-in method _imp.is_builtin>,12,0.000017,0.000017,0.0002
+v2-class,_compiler.py:_code,4,0.000017,0.001049,0.0002
+v2-class,<method 'disable' of '_lsprof.Profiler' objects>,1,0.000017,0.000017,0.0002
+v2-class,<built-in method builtins.min>,138,0.000017,0.000017,0.0002
+v2-class,<built-in method _warnings.warn>,1,0.000016,0.000054,0.0002
+v2-class,<built-in method builtins.getattr>,70,0.000016,0.000016,0.0002
+v2-class,_parser.py:parse,4,0.000016,0.000994,0.0002
+v2-class,<built-in method builtins.dir>,1,0.000016,0.000016,0.0002
+v2-class,<frozen importlib._bootstrap_external>:_path_importer_cache,39,0.000015,0.000072,0.0002
+v2-class,<frozen importlib._bootstrap>:find_spec,22,0.000015,0.000041,0.0002
+v2-class,<built-in method _imp.create_builtin>,2,0.000015,0.000015,0.0002
+v2-class,<frozen importlib._bootstrap_external>:_get_cached,10,0.000015,0.000185,0.0002
+v2-class,_parser.py:__init__,70,0.000015,0.000009,0.0002
+v2-class,<method 'write' of '_io.TextIOWrapper' objects>,1,0.000014,0.000014,0.0002
+v2-class,<frozen importlib._bootstrap>:_call_with_frames_removed,26,0.000014,0.012280,0.0002
+v2-class,<frozen importlib._bootstrap_external>:_path_is_mode_type,15,0.000013,0.000446,0.0002
+v2-class,<frozen importlib._bootstrap_external>:_relax_case,32,0.000013,0.000013,0.0002
+v2-class,<frozen importlib._bootstrap_external>:_check_name_wrapper,11,0.000013,0.000014,0.0002
+v2-class,<frozen importlib._bootstrap_external>:_validate_timestamp_pyc,11,0.000013,0.000028,0.0002
+v2-class,<built-in method builtins.hasattr>,36,0.000012,0.000012,0.0002
+v2-class,<frozen importlib._bootstrap_external>:_fill_cache,1,0.000012,0.000103,0.0001
+v2-class,<built-in method nt._path_splitroot>,11,0.000012,0.000012,0.0001
+v2-class,__init__.py:basicConfig,1,0.000012,0.000043,0.0001
+v2-class,_compiler.py:_simple,26,0.000012,0.000034,0.0001
+v2-class,<frozen importlib._bootstrap_external>:_path_isfile,14,0.000011,0.000448,0.0001
+v2-class,<method 'find' of 'bytearray' objects>,60,0.000011,0.000011,0.0001
+v2-class,_parser.py:opengroup,13,0.000011,0.000021,0.0001
+v2-class,<frozen importlib._bootstrap>:cb,12,0.000011,0.000017,0.0001
+v2-class,<method 'search' of 're.Pattern' objects>,2,0.000010,0.000010,0.0001
+v2-class,<built-in method builtins.setattr>,43,0.000010,0.000010,0.0001
+v2-class,<frozen importlib._bootstrap>:_new_module,10,0.000010,0.000010,0.0001
+v2-class,_compiler.py:_bytes_to_codes,2,0.000010,0.000015,0.0001
+v2-class,string.py:__init_subclass__,1,0.000010,0.000861,0.0001
+v2-class,threading.py:Thread,1,0.000010,0.000010,0.0001
+v2-class,enum.py:__and__,4,0.000009,0.000024,0.0001
+v2-class,<frozen importlib._bootstrap>:remove,14,0.000009,0.000013,0.0001
+v2-class,enum.py:_missing_,1,0.000009,0.000025,0.0001
+v2-class,enum.py:__new__,5,0.000009,0.000034,0.0001
+v2-class,<frozen importlib._bootstrap_external>:path_stats,11,0.000009,0.000349,0.0001
+v2-class,_parser.py:_uniq,11,0.000009,0.000017,0.0001
+v2-class,__init__.py:Filter,1,0.000009,0.000009,0.0001
+v2-class,<method 'rfind' of 'str' objects>,42,0.000009,0.000009,0.0001
+v2-class,<built-in method _imp.acquire_lock>,58,0.000009,0.000009,0.0001
+v2-class,<frozen importlib._bootstrap>:cached,21,0.000008,0.000193,0.0001
+v2-class,stats.py:StationStats,1,0.000008,0.000008,0.0001
+v2-class,enum.py:_get_value,15,0.000008,0.000012,0.0001
+v2-class,<built-in method _imp.release_lock>,58,0.000008,0.000008,0.0001
+v2-class,<built-in method fromkeys>,11,0.000008,0.000008,0.0001
+v2-class,<method '__exit__' of '_thread.RLock' objects>,34,0.000008,0.000008,0.0001
+v2-class,<method 'extend' of 'list' objects>,14,0.000008,0.000009,0.0001
+v2-class,_parser.py:closegroup,13,0.000008,0.000064,0.0001
+v2-class,<method 'pop' of 'dict' objects>,28,0.000008,0.000008,0.0001
+v2-class,<frozen runpy>:run_module,1,0.000007,8.185036,0.0001
+v2-class,_parser.py:groups,34,0.000007,0.000010,0.0001
+v2-class,<built-in method builtins.ord>,75,0.000007,0.000007,0.0001
+v2-class,enum.py:__call__,5,0.000007,0.000042,0.0001
+v2-class,<frozen importlib._bootstrap>:parent,16,0.000007,0.000011,0.0001
+v2-class,__init__.py:LoggerAdapter,1,0.000007,0.000008,0.0001
+v2-class,<built-in method __new__ of type object at 0x00007FFD039C48B0>,15,0.000007,0.000007,0.0001
+v2-class,<frozen importlib._bootstrap>:spec_from_loader,2,0.000007,0.000015,0.0001
+v2-class,_parser.py:getuntil,4,0.000007,0.000010,0.0001
+v2-class,<built-in method from_bytes>,33,0.000007,0.000007,0.0001
+v2-class,traceback.py:FrameSummary,1,0.000007,0.000007,0.0001
+v2-class,_compiler.py:_get_literal_prefix,3,0.000007,0.000009,0.0001
+v2-class,<frozen importlib._bootstrap_external>:_path_hooks,1,0.000007,0.000056,0.0001
+v2-class,_parser.py:__setitem__,27,0.000006,0.000008,0.0001
+v2-class,traceback.py:TracebackException,1,0.000006,0.000006,0.0001
+v2-class,traceback.py:StackSummary,1,0.000006,0.000006,0.0001
+v2-class,__init__.py:StreamHandler,1,0.000006,0.000006,0.0001
+v2-class,<built-in method _sre.compile>,4,0.000006,0.000006,0.0001
+v2-class,<frozen importlib._bootstrap_external>:__init__,11,0.000006,0.000013,0.0001
+v2-class,<built-in method nt.fspath>,32,0.000006,0.000006,0.0001
+v2-class,<frozen importlib._bootstrap>:_requires_builtin_wrapper,2,0.000006,0.000006,0.0001
+v2-class,__init__.py:Logger,1,0.000006,0.000006,0.0001
+v2-class,<frozen runpy>:_run_code,1,0.000006,8.171471,0.0001
+v2-class,<frozen importlib._bootstrap_external>:_path_abspath,11,0.000006,0.000046,0.0001
+v2-class,__init__.py:Handler,1,0.000006,0.000006,0.0001
+v2-class,<built-in method builtins.__import__>,3,0.000006,0.013032,0.0001
+v2-class,<frozen zipimport>:__init__,1,0.000005,0.000022,0.0001
+v2-class,enum.py:__or__,1,0.000005,0.000044,0.0001
+v2-class,weakref.py:__init__,1,0.000005,0.000008,0.0001
+v2-class,linecache.py:getlines,1,0.000005,0.000008,0.0001
+v2-class,threading.py:Event,1,0.000005,0.000005,0.0001
+v2-class,<built-in method _sre.unicode_iscased>,36,0.000005,0.000005,0.0001
+v2-class,<built-in method _imp.find_frozen>,10,0.000005,0.000005,0.0001
+v2-class,<built-in method _thread.get_ident>,28,0.000005,0.000005,0.0001
+v2-class,<built-in method _sre.unicode_tolower>,40,0.000005,0.000005,0.0001
+v2-class,_parser.py:_parse_flags,2,0.000005,0.000005,0.0001
+v2-class,<method 'replace' of 'str' objects>,13,0.000004,0.000004,0.0001
+v2-class,__init__.py:compile,4,0.000004,0.002146,0.0001
+v2-class,_compiler.py:_combine_flags,15,0.000004,0.000004,0.0001
+v2-class,<frozen importlib._bootstrap_external>:path_hook_for_FileFinder,1,0.000004,0.000028,0.0000
+v2-class,warnings.py:_formatwarnmsg_impl,1,0.000004,0.000014,0.0000
+v2-class,threading.py:Condition,1,0.000004,0.000004,0.0000
+v2-class,__init__.py:_addHandlerRef,2,0.000004,0.000005,0.0000
+v2-class,__future__.py:_Feature,1,0.000004,0.000004,0.0000
+v2-class,<built-in method _weakref._remove_dead_weakref>,14,0.000004,0.000004,0.0000
+v2-class,threading.py:RLock,4,0.000004,0.000004,0.0000
+v2-class,__init__.py:validate,2,0.000004,0.000014,0.0000
+v2-class,threading.py:Barrier,1,0.000004,0.000004,0.0000
+v2-class,<method 'pop' of 'list' objects>,16,0.000004,0.000004,0.0000
+v2-class,__init__.py:Manager,1,0.000004,0.000004,0.0000
+v2-class,__init__.py:_clear_cache,1,0.000004,0.000004,0.0000
+v2-class,<method 'remove' of 'list' objects>,14,0.000004,0.000004,0.0000
+v2-class,<frozen importlib._bootstrap>:_lock_unlock_module,2,0.000003,0.000026,0.0000
+v2-class,warnings.py:_showwarnmsg_impl,1,0.000003,0.000034,0.0000
+v2-class,<method 'translate' of 'bytearray' objects>,6,0.000003,0.000003,0.0000
+v2-class,<method 'tolist' of 'memoryview' objects>,2,0.000003,0.000003,0.0000
+v2-class,enum.py:_iter_member_by_value_,3,0.000003,0.000006,0.0000
+v2-class,_compiler.py:_generate_overlap_table,2,0.000003,0.000004,0.0000
+v2-class,enum.py:_iter_member_by_def_,3,0.000003,0.000014,0.0000
+v2-class,_colorize.py:ANSIColors,1,0.000003,0.000003,0.0000
+v2-class,__init__.py:PercentStyle,1,0.000003,0.000549,0.0000
+v2-class,__init__.py:StrFormatStyle,1,0.000003,0.000799,0.0000
+v2-class,warnings.py:deprecated,1,0.000003,0.000003,0.0000
+v2-class,<built-in method time.time_ns>,1,0.000003,0.000003,0.0000
+v2-class,<built-in method _imp._fix_co_filename>,11,0.000003,0.000003,0.0000
+v2-class,threading.py:set,1,0.000003,0.000012,0.0000
+v2-class,<built-in method _thread.allocate_lock>,12,0.000003,0.000003,0.0000
+v2-class,<frozen ntpath>:normcase,1,0.000003,0.000006,0.0000
+v2-class,__init__.py:setLevel,1,0.000003,0.000008,0.0000
+v2-class,warnings.py:_formatwarnmsg,1,0.000003,0.000017,0.0000
+v2-class,__init__.py:createLock,2,0.000003,0.000005,0.0000
+v2-class,string.py:Template,1,0.000003,0.000003,0.0000
+v2-class,<frozen importlib._bootstrap>:create_module,2,0.000003,0.000020,0.0000
+v2-class,_compiler.py:isstring,8,0.000003,0.000003,0.0000
+v2-class,<method 'format' of 'str' objects>,1,0.000003,0.000003,0.0000
+v2-class,_weakrefset.py:__init__,1,0.000002,0.000002,0.0000
+v2-class,types.py:__getattr__,1,0.000002,0.000002,0.0000
+v2-class,weakref.py:update,1,0.000002,0.000003,0.0000
+v2-class,linecache.py:updatecache,1,0.000002,0.000003,0.0000
+v2-class,__init__.py:Formatter,1,0.000002,0.000002,0.0000
+v2-class,<built-in method _winapi.LCMapStringEx>,1,0.000002,0.000002,0.0000
+v2-class,<method 'isidentifier' of 'str' objects>,11,0.000002,0.000002,0.0000
+v2-class,__init__.py:_checkLevel,5,0.000002,0.000003,0.0000
+v2-class,threading.py:_is_owned,1,0.000002,0.000003,0.0000
+v2-class,<method 'add' of 'set' objects>,11,0.000002,0.000002,0.0000
+v2-class,__future__.py:__init__,10,0.000002,0.000002,0.0000
+v2-class,_compiler.py:_get_iscased,4,0.000002,0.000002,0.0000
+v2-class,_parser.py:fix_flags,4,0.000002,0.000002,0.0000
+v2-class,enum.py:__get__,3,0.000002,0.000003,0.0000
+v2-class,threading.py:_DummyThread,1,0.000002,0.000002,0.0000
+v2-class,<built-in method sys.intern>,7,0.000002,0.000002,0.0000
+v2-class,linecache.py:getline,1,0.000002,0.000010,0.0000
+v2-class,string.py:Formatter,1,0.000002,0.000002,0.0000
+v2-class,threading.py:_RLock,1,0.000002,0.000002,0.0000
+v2-class,threading.py:_set_native_id,1,0.000002,0.000002,0.0000
+v2-class,threading.py:notify_all,1,0.000002,0.000006,0.0000
+v2-class,enum.py:_iter_bits_lsb,3,0.000002,0.000002,0.0000
+v2-class,__init__.py:StringTemplateStyle,1,0.000002,0.000002,0.0000
+v2-class,warnings.py:__init__,1,0.000002,0.000002,0.0000
+v2-class,warnings.py:catch_warnings,1,0.000002,0.000002,0.0000
+v2-class,_parser.py:checkgroupname,4,0.000002,0.000003,0.0000
+v2-class,<frozen importlib._bootstrap>:has_location,12,0.000002,0.000002,0.0000
+v2-class,_parser.py:seek,3,0.000002,0.000002,0.0000
+v2-class,<frozen importlib._bootstrap_external>:create_module,10,0.000002,0.000002,0.0000
+v2-class,__init__.py:escape,1,0.000002,0.000003,0.0000
+v2-class,<frozen importlib.util>:find_spec,1,0.000002,0.000002,0.0000
+v2-class,warnings.py:_showwarnmsg,1,0.000002,0.000036,0.0000
+v2-class,traceback.py:_ExceptionPrintContext,1,0.000002,0.000002,0.0000
+v2-class,<method 'setter' of 'property' objects>,4,0.000002,0.000002,0.0000
+v2-class,__init__.py:Filterer,1,0.000001,0.000001,0.0000
+v2-class,__init__.py:addHandler,1,0.000001,0.000002,0.0000
+v2-class,threading.py:__enter__,1,0.000001,0.000002,0.0000
+v2-class,<method 'lower' of 'str' objects>,7,0.000001,0.000001,0.0000
+v2-class,<frozen importlib._bootstrap>:exec_module,2,0.000001,0.000004,0.0000
+v2-class,_weakrefset.py:add,1,0.000001,0.000002,0.0000
+v2-class,__init__.py:_StderrHandler,1,0.000001,0.000001,0.0000
+v2-class,__init__.py:FileHandler,1,0.000001,0.000001,0.0000
+v2-class,<method '__contains__' of 'frozenset' objects>,7,0.000001,0.000001,0.0000
+v2-class,<frozen importlib._bootstrap_external>:get_filename,11,0.000001,0.000001,0.0000
+v2-class,threading.py:notify,1,0.000001,0.000004,0.0000
+v2-class,threading.py:Semaphore,1,0.000001,0.000001,0.0000
+v2-class,<method 'items' of 'dict' objects>,6,0.000001,0.000001,0.0000
+v2-class,<method 'update' of 'dict' objects>,1,0.000001,0.000001,0.0000
+v2-class,__init__.py:LogRecord,1,0.000001,0.000001,0.0000
+v2-class,__init__.py:BufferingFormatter,1,0.000001,0.000001,0.0000
+v2-class,__init__.py:NullHandler,1,0.000001,0.000001,0.0000
+v2-class,<method 'partition' of 'str' objects>,4,0.000001,0.000001,0.0000
+v2-class,<frozen importlib._bootstrap>:_handle_fromlist,1,0.000001,0.000002,0.0000
+v2-class,threading.py:_make_invoke_excepthook,1,0.000001,0.000001,0.0000
+v2-class,threading.py:Timer,1,0.000001,0.000001,0.0000
+v2-class,<method 'translate' of 'str' objects>,1,0.000001,0.000001,0.0000
+v2-class,<frozen importlib._bootstrap_external>:_path_isdir,1,0.000001,0.000010,0.0000
+v2-class,threading.py:BoundedSemaphore,1,0.000001,0.000001,0.0000
+v2-class,<built-in method _imp.exec_builtin>,2,0.000001,0.000001,0.0000
+v2-class,warnings.py:WarningMessage,1,0.000001,0.000001,0.0000
+v2-class,threading.py:__exit__,1,0.000001,0.000001,0.0000
+v2-class,threading.py:_DeleteDummyThreadOnDel,1,0.000001,0.000001,0.0000
+v2-class,__init__.py:RootLogger,1,0.000001,0.000001,0.0000
+v2-class,<built-in method _sre.ascii_tolower>,4,0.000001,0.000001,0.0000
+v2-class,<method 'cast' of 'memoryview' objects>,2,0.000001,0.000001,0.0000
+v2-class,<built-in method builtins.any>,4,0.000001,0.000001,0.0000
+v2-class,_compiler.py:_get_charset_prefix,1,0.000001,0.000001,0.0000
+v2-class,<method 'setdefault' of 'dict' objects>,1,0.000001,0.000001,0.0000
+v2-class,enum.py:value,3,0.000001,0.000001,0.0000
+v2-class,traceback.py:_Sentinel,1,0.000001,0.000001,0.0000
+v2-class,__init__.py:PlaceHolder,1,0.000001,0.000001,0.0000
+v2-class,warnings.py:_OptionError,1,0.000001,0.000001,0.0000
+v2-class,threading.py:_MainThread,1,0.000001,0.000001,0.0000
+v2-class,<built-in method atexit.register>,1,0.000001,0.000001,0.0000
+v2-class,<method '__enter__' of '_thread.lock' objects>,1,0.000001,0.000001,0.0000
+v2-class,<built-in method _thread._make_thread_handle>,1,0.000001,0.000001,0.0000
+v2-class,<lambda>,2,0.000000,0.000000,0.0000
+v2-class,__init__.py:disable,1,0.000000,0.000001,0.0000
+v2-class,warnings.py:_processoptions,1,0.000000,0.000000,0.0000
+v2-class,<built-in method _sre.ascii_iscased>,4,0.000000,0.000000,0.0000
+v2-class,<method 'acquire' of '_thread.lock' objects>,1,0.000000,0.000000,0.0000
+v2-class,<built-in method _thread.get_native_id>,1,0.000000,0.000000,0.0000
+v2-class,<frozen importlib._bootstrap>:is_package,2,0.000000,0.000000,0.0000
+v2-class,threading.py:BrokenBarrierError,1,0.000000,0.000000,0.0000
+v2-class,<method '__exit__' of '_thread.lock' objects>,1,0.000000,0.000000,0.0000
+v2-class,<built-in method _thread._get_main_thread_ident>,1,0.000000,0.000000,0.0000
+v2-class,<method 'values' of 'dict' objects>,1,0.000000,0.000000,0.0000
+v2-class,<built-in method sys._getframemodulename>,1,0.000000,0.000000,0.0000
+v2-class,__init__.py:setFormatter,1,0.000000,0.000000,0.0000
+v2-class,__init__.py:_register_at_fork_reinit_lock,2,0.000000,0.000000,0.0000
+v2-class,<method 'clear' of 'dict' objects>,1,0.000000,0.000000,0.0000
+v2-class,<method '__init_subclass__' of 'object' objects>,1,0.000000,0.000000,0.0000
+v2-class,<built-in method builtins.issubclass>,1,0.000000,0.000000,0.0000
+v3-slots,main.py:main,1,5.967528,9.975086,59.7444
+v3-slots,<method 'split' of 'bytes' objects>,10000000,1.510556,1.510556,15.1231
+v3-slots,<method 'get' of 'dict' objects>,10000084,1.286252,1.286252,12.8774
+v3-slots,stats.py:update,9999589,1.209869,1.209869,12.1127
+v3-slots,<built-in method _io.open_code>,11,0.004021,0.004021,0.0403
+v3-slots,<built-in method nt.stat>,59,0.001542,0.001542,0.0154
+v3-slots,<built-in method marshal.loads>,11,0.001110,0.001110,0.0111
+v3-slots,<frozen importlib._bootstrap_external>:_path_join,163,0.000648,0.000933,0.0065
+v3-slots,<method 'read' of '_io.BufferedReader' objects>,11,0.000429,0.000429,0.0043
+v3-slots,<built-in method builtins.__build_class__>,44,0.000421,0.001896,0.0042
+v3-slots,_parser.py:_parse,29,0.000361,0.001112,0.0036
+v3-slots,stats.py:__repr__,411,0.000344,0.000447,0.0034
+v3-slots,_compiler.py:_optimize_charset,20,0.000324,0.000405,0.0032
+v3-slots,<built-in method builtins.len>,1021,0.000289,0.000302,0.0029
+v3-slots,<method '__exit__' of '_io._IOBase' objects>,12,0.000267,0.000267,0.0027
+v3-slots,<module>,11,0.000227,9.975116,0.0023
+v3-slots,<frozen importlib._bootstrap_external>:find_spec,42,0.000213,0.002554,0.0021
+v3-slots,_compiler.py:_compile,61,0.000211,0.000782,0.0021
+v3-slots,<method 'append' of 'list' objects>,868,0.000116,0.000116,0.0012
+v3-slots,stats.py:mean,411,0.000103,0.000103,0.0010
+v3-slots,<frozen importlib._bootstrap_external>:get_code,11,0.000093,0.006433,0.0009
+v3-slots,_parser.py:__getitem__,349,0.000088,0.000127,0.0009
+v3-slots,<built-in method builtins.exec>,12,0.000088,9.988417,0.0009
+v3-slots,_parser.py:get,431,0.000087,0.000145,0.0009
+v3-slots,<built-in method nt.listdir>,1,0.000085,0.000085,0.0008
+v3-slots,_parser.py:getwidth,74,0.000076,0.000095,0.0008
+v3-slots,_parser.py:_parse_sub,20,0.000076,0.001141,0.0008
+v3-slots,_parser.py:__next,512,0.000070,0.000070,0.0007
+v3-slots,<built-in method _io.open>,1,0.000070,0.000070,0.0007
+v3-slots,<method 'rstrip' of 'str' objects>,510,0.000068,0.000068,0.0007
+v3-slots,<method 'endswith' of 'str' objects>,553,0.000068,0.000068,0.0007
+v3-slots,<frozen importlib._bootstrap_external>:_get_spec,20,0.000065,0.002547,0.0006
+v3-slots,<built-in method builtins.eval>,1,0.000063,0.000064,0.0006
+v3-slots,<frozen importlib._bootstrap>:_find_spec,12,0.000062,0.002693,0.0006
+v3-slots,<method 'decode' of 'bytes' objects>,411,0.000061,0.000061,0.0006
+v3-slots,<method 'startswith' of 'str' objects>,439,0.000061,0.000061,0.0006
+v3-slots,<frozen importlib._bootstrap>:acquire,14,0.000057,0.000170,0.0006
+v3-slots,<frozen importlib._bootstrap>:_find_and_load,12,0.000056,0.012717,0.0006
+v3-slots,<frozen importlib._bootstrap_external>:cache_from_source,21,0.000055,0.000309,0.0006
+v3-slots,<built-in method builtins.sorted>,2,0.000055,0.000060,0.0005
+v3-slots,<built-in method builtins.isinstance>,470,0.000054,0.000054,0.0005
+v3-slots,<method 'join' of 'str' objects>,188,0.000050,0.000051,0.0005
+v3-slots,__init__.py:namedtuple,1,0.000047,0.000123,0.0005
+v3-slots,<method 'write' of '_io.TextIOWrapper' objects>,2,0.000047,0.000047,0.0005
+v3-slots,<frozen importlib._bootstrap>:_get_module_lock,14,0.000039,0.000059,0.0004
+v3-slots,<frozen importlib._bootstrap_external>:get_data,11,0.000038,0.004604,0.0004
+v3-slots,__init__.py:_compile,4,0.000038,0.002144,0.0004
+v3-slots,<frozen importlib._bootstrap>:_init_module_attrs,12,0.000037,0.000246,0.0004
+v3-slots,stats.py:__init__,411,0.000036,0.000036,0.0004
+v3-slots,<frozen importlib._bootstrap>:__enter__,58,0.000034,0.000225,0.0003
+v3-slots,<frozen importlib._bootstrap>:__init__,64,0.000034,0.000016,0.0003
+v3-slots,<frozen importlib._bootstrap>:_load_unlocked,12,0.000033,0.012411,0.0003
+v3-slots,<frozen importlib._bootstrap_external>:_path_stat,59,0.000033,0.001575,0.0003
+v3-slots,_compiler.py:_mk_bitmap,6,0.000031,0.000035,0.0003
+v3-slots,<frozen importlib._bootstrap_external>:spec_from_file_location,10,0.000030,0.000078,0.0003
+v3-slots,<frozen importlib._bootstrap>:_find_and_load_unlocked,12,0.000029,0.012667,0.0003
+v3-slots,<frozen importlib._bootstrap>:release,14,0.000026,0.000040,0.0003
+v3-slots,<frozen importlib._bootstrap>:setdefault,14,0.000026,0.000063,0.0003
+v3-slots,_parser.py:match,181,0.000026,0.000033,0.0003
+v3-slots,<frozen importlib._bootstrap_external>:_path_split,21,0.000025,0.000071,0.0003
+v3-slots,_parser.py:__len__,131,0.000025,0.000036,0.0002
+v3-slots,<frozen importlib._bootstrap_external>:exec_module,10,0.000025,0.012369,0.0002
+v3-slots,__init__.py:__init__,14,0.000025,0.000019,0.0002
+v3-slots,<frozen importlib._bootstrap>:_verbose_message,168,0.000024,0.000024,0.0002
+v3-slots,<frozen importlib._bootstrap_external>:_classify_pyc,11,0.000022,0.000040,0.0002
+v3-slots,<built-in method builtins.max>,37,0.000022,0.000048,0.0002
+v3-slots,threading.py:__init__,4,0.000022,0.000040,0.0002
+v3-slots,<frozen importlib._bootstrap_external>:_compile_bytecode,11,0.000021,0.001138,0.0002
+v3-slots,<frozen importlib._bootstrap>:module_from_spec,12,0.000021,0.000298,0.0002
+v3-slots,_parser.py:_escape,21,0.000020,0.000030,0.0002
+v3-slots,_parser.py:tell,76,0.000020,0.000028,0.0002
+v3-slots,<frozen importlib._bootstrap_external>:_unpack_uint32,33,0.000020,0.000031,0.0002
+v3-slots,_compiler.py:_compile_charset,20,0.000020,0.000030,0.0002
+v3-slots,<genexpr>,78,0.000020,0.000026,0.0002
+v3-slots,_compiler.py:_compile_info,4,0.000020,0.000073,0.0002
+v3-slots,<method 'rpartition' of 'str' objects>,81,0.000020,0.000020,0.0002
+v3-slots,<frozen importlib._bootstrap>:__exit__,58,0.000019,0.000040,0.0002
+v3-slots,<frozen importlib._bootstrap_external>:_path_isabs,11,0.000019,0.000042,0.0002
+v3-slots,_parser.py:append,69,0.000019,0.000028,0.0002
+v3-slots,<frozen runpy>:_get_module_details,1,0.000019,0.013234,0.0002
+v3-slots,<frozen importlib._bootstrap>:__new__,14,0.000018,0.000024,0.0002
+v3-slots,<method 'disable' of '_lsprof.Profiler' objects>,1,0.000018,0.000018,0.0002
+v3-slots,<built-in method _warnings.warn>,1,0.000018,0.000060,0.0002
+v3-slots,_compiler.py:compile,4,0.000018,0.002068,0.0002
+v3-slots,_compiler.py:_code,4,0.000017,0.000873,0.0002
+v3-slots,_parser.py:parse,4,0.000017,0.001168,0.0002
+v3-slots,<built-in method builtins.min>,138,0.000017,0.000017,0.0002
+v3-slots,<built-in method _imp.is_builtin>,12,0.000017,0.000017,0.0002
+v3-slots,<built-in method builtins.dir>,1,0.000016,0.000016,0.0002
+v3-slots,<built-in method builtins.getattr>,70,0.000015,0.000015,0.0002
+v3-slots,_parser.py:__init__,70,0.000015,0.000010,0.0002
+v3-slots,<frozen importlib._bootstrap_external>:_path_importer_cache,39,0.000015,0.000073,0.0001
+v3-slots,<built-in method _imp.create_builtin>,2,0.000014,0.000014,0.0001
+v3-slots,<frozen importlib._bootstrap>:find_spec,22,0.000014,0.000037,0.0001
+v3-slots,<frozen importlib._bootstrap_external>:_get_cached,10,0.000014,0.000178,0.0001
+v3-slots,<frozen importlib._bootstrap_external>:_validate_timestamp_pyc,11,0.000014,0.000029,0.0001
+v3-slots,<frozen importlib._bootstrap_external>:_path_is_mode_type,15,0.000013,0.000461,0.0001
+v3-slots,<method 'pop' of 'dict' objects>,28,0.000013,0.000013,0.0001
+v3-slots,<frozen importlib._bootstrap>:_call_with_frames_removed,26,0.000013,0.011710,0.0001
+v3-slots,_compiler.py:_simple,26,0.000013,0.000035,0.0001
+v3-slots,<frozen importlib._bootstrap_external>:_check_name_wrapper,11,0.000013,0.000014,0.0001
+v3-slots,<built-in method nt._path_splitroot>,11,0.000013,0.000013,0.0001
+v3-slots,<frozen importlib._bootstrap_external>:_relax_case,32,0.000012,0.000012,0.0001
+v3-slots,<frozen importlib._bootstrap_external>:_fill_cache,1,0.000012,0.000100,0.0001
+v3-slots,<frozen importlib._bootstrap_external>:_path_isfile,14,0.000012,0.000463,0.0001
+v3-slots,_parser.py:opengroup,13,0.000011,0.000021,0.0001
+v3-slots,__init__.py:basicConfig,1,0.000011,0.000039,0.0001
+v3-slots,<method 'find' of 'bytearray' objects>,60,0.000011,0.000011,0.0001
+v3-slots,<built-in method builtins.hasattr>,36,0.000011,0.000011,0.0001
+v3-slots,_compiler.py:_bytes_to_codes,2,0.000010,0.000015,0.0001
+v3-slots,<frozen importlib._bootstrap>:cb,12,0.000010,0.000017,0.0001
+v3-slots,<frozen importlib._bootstrap>:remove,14,0.000010,0.000015,0.0001
+v3-slots,string.py:__init_subclass__,1,0.000010,0.000846,0.0001
+v3-slots,enum.py:__and__,4,0.000010,0.000024,0.0001
+v3-slots,<built-in method builtins.setattr>,43,0.000010,0.000010,0.0001
+v3-slots,enum.py:__new__,5,0.000009,0.000034,0.0001
+v3-slots,<frozen importlib._bootstrap>:_new_module,10,0.000009,0.000009,0.0001
+v3-slots,enum.py:_missing_,1,0.000009,0.000025,0.0001
+v3-slots,_parser.py:_uniq,11,0.000009,0.000016,0.0001
+v3-slots,<built-in method _imp.release_lock>,58,0.000009,0.000009,0.0001
+v3-slots,<frozen importlib._bootstrap_external>:_path_hooks,1,0.000009,0.000058,0.0001
+v3-slots,<method 'rfind' of 'str' objects>,42,0.000009,0.000009,0.0001
+v3-slots,<frozen importlib._bootstrap>:cached,21,0.000008,0.000186,0.0001
+v3-slots,threading.py:Thread,1,0.000008,0.000009,0.0001
+v3-slots,<built-in method builtins.ord>,75,0.000008,0.000008,0.0001
+v3-slots,<built-in method _imp.acquire_lock>,58,0.000008,0.000008,0.0001
+v3-slots,<frozen importlib._bootstrap_external>:path_stats,11,0.000008,0.000363,0.0001
+v3-slots,stats.py:StationStats,1,0.000008,0.000008,0.0001
+v3-slots,_parser.py:closegroup,13,0.000008,0.000067,0.0001
+v3-slots,<method 'search' of 're.Pattern' objects>,2,0.000008,0.000008,0.0001
+v3-slots,<method '__exit__' of '_thread.RLock' objects>,34,0.000007,0.000007,0.0001
+v3-slots,<built-in method from_bytes>,33,0.000007,0.000007,0.0001
+v3-slots,enum.py:__call__,5,0.000007,0.000041,0.0001
+v3-slots,enum.py:_get_value,15,0.000007,0.000011,0.0001
+v3-slots,<frozen runpy>:run_module,1,0.000007,9.988368,0.0001
+v3-slots,_compiler.py:_get_literal_prefix,3,0.000007,0.000010,0.0001
+v3-slots,__init__.py:LoggerAdapter,1,0.000007,0.000008,0.0001
+v3-slots,_parser.py:getuntil,4,0.000007,0.000010,0.0001
+v3-slots,<method 'extend' of 'list' objects>,14,0.000007,0.000008,0.0001
+v3-slots,<frozen importlib._bootstrap_external>:__init__,11,0.000007,0.000014,0.0001
+v3-slots,<frozen importlib._bootstrap>:parent,16,0.000007,0.000010,0.0001
+v3-slots,<built-in method fromkeys>,11,0.000007,0.000007,0.0001
+v3-slots,_parser.py:groups,34,0.000007,0.000010,0.0001
+v3-slots,_parser.py:__setitem__,27,0.000006,0.000008,0.0001
+v3-slots,traceback.py:FrameSummary,1,0.000006,0.000006,0.0001
+v3-slots,<built-in method __new__ of type object at 0x00007FFD039C48B0>,15,0.000006,0.000006,0.0001
+v3-slots,<built-in method _sre.compile>,4,0.000006,0.000006,0.0001
+v3-slots,<frozen importlib._bootstrap>:spec_from_loader,2,0.000006,0.000013,0.0001
+v3-slots,traceback.py:StackSummary,1,0.000006,0.000006,0.0001
+v3-slots,<built-in method builtins.__import__>,3,0.000006,0.012721,0.0001
+v3-slots,enum.py:__or__,1,0.000006,0.000043,0.0001
+v3-slots,__init__.py:StreamHandler,1,0.000006,0.000006,0.0001
+v3-slots,<built-in method nt.fspath>,32,0.000006,0.000006,0.0001
+v3-slots,__init__.py:Logger,1,0.000005,0.000005,0.0001
+v3-slots,<frozen importlib._bootstrap_external>:_path_abspath,11,0.000005,0.000047,0.0001
+v3-slots,traceback.py:TracebackException,1,0.000005,0.000005,0.0001
+v3-slots,<built-in method _sre.unicode_iscased>,36,0.000005,0.000005,0.0001
+v3-slots,<built-in method _imp.find_frozen>,10,0.000005,0.000005,0.0001
+v3-slots,__init__.py:Handler,1,0.000005,0.000005,0.0000
+v3-slots,weakref.py:__init__,1,0.000005,0.000008,0.0000
+v3-slots,linecache.py:getlines,1,0.000005,0.000008,0.0000
+v3-slots,<built-in method _thread.get_ident>,28,0.000005,0.000005,0.0000
+v3-slots,<frozen importlib._bootstrap>:_requires_builtin_wrapper,2,0.000005,0.000005,0.0000
+v3-slots,<built-in method _sre.unicode_tolower>,40,0.000005,0.000005,0.0000
+v3-slots,warnings.py:_formatwarnmsg_impl,1,0.000005,0.000016,0.0000
+v3-slots,warnings.py:_showwarnmsg_impl,1,0.000005,0.000038,0.0000
+v3-slots,<frozen zipimport>:__init__,1,0.000005,0.000022,0.0000
+v3-slots,<frozen runpy>:_run_code,1,0.000005,9.975127,0.0000
+v3-slots,<method 'replace' of 'str' objects>,13,0.000004,0.000004,0.0000
+v3-slots,<built-in method _weakref._remove_dead_weakref>,14,0.000004,0.000004,0.0000
+v3-slots,<frozen importlib._bootstrap_external>:path_hook_for_FileFinder,1,0.000004,0.000027,0.0000
+v3-slots,threading.py:RLock,4,0.000004,0.000004,0.0000
+v3-slots,__init__.py:compile,4,0.000004,0.002148,0.0000
+v3-slots,_parser.py:_parse_flags,2,0.000004,0.000005,0.0000
+v3-slots,<method 'remove' of 'list' objects>,14,0.000004,0.000004,0.0000
+v3-slots,_compiler.py:_combine_flags,15,0.000004,0.000004,0.0000
+v3-slots,<method 'pop' of 'list' objects>,16,0.000004,0.000004,0.0000
+v3-slots,__init__.py:validate,2,0.000004,0.000011,0.0000
+v3-slots,threading.py:Condition,1,0.000004,0.000004,0.0000
+v3-slots,__future__.py:_Feature,1,0.000004,0.000004,0.0000
+v3-slots,__init__.py:_addHandlerRef,2,0.000004,0.000004,0.0000
+v3-slots,linecache.py:getline,1,0.000003,0.000012,0.0000
+v3-slots,__init__.py:Manager,1,0.000003,0.000004,0.0000
+v3-slots,__init__.py:_clear_cache,1,0.000003,0.000004,0.0000
+v3-slots,<frozen importlib._bootstrap>:_lock_unlock_module,2,0.000003,0.000025,0.0000
+v3-slots,enum.py:_iter_member_by_def_,3,0.000003,0.000013,0.0000
+v3-slots,threading.py:Barrier,1,0.000003,0.000003,0.0000
+v3-slots,__init__.py:PercentStyle,1,0.000003,0.000547,0.0000
+v3-slots,warnings.py:_formatwarnmsg,1,0.000003,0.000019,0.0000
+v3-slots,<method 'translate' of 'bytearray' objects>,6,0.000003,0.000003,0.0000
+v3-slots,<method 'tolist' of 'memoryview' objects>,2,0.000003,0.000003,0.0000
+v3-slots,__init__.py:StrFormatStyle,1,0.000003,0.000818,0.0000
+v3-slots,threading.py:set,1,0.000003,0.000012,0.0000
+v3-slots,_compiler.py:_generate_overlap_table,2,0.000003,0.000003,0.0000
+v3-slots,<frozen ntpath>:normcase,1,0.000003,0.000006,0.0000
+v3-slots,enum.py:_iter_member_by_value_,3,0.000003,0.000005,0.0000
+v3-slots,_colorize.py:ANSIColors,1,0.000003,0.000003,0.0000
+v3-slots,threading.py:Event,1,0.000003,0.000003,0.0000
+v3-slots,<built-in method time.time_ns>,1,0.000003,0.000003,0.0000
+v3-slots,<method 'format' of 'str' objects>,1,0.000003,0.000003,0.0000
+v3-slots,<built-in method _imp._fix_co_filename>,11,0.000003,0.000003,0.0000
+v3-slots,<built-in method _thread.allocate_lock>,12,0.000003,0.000003,0.0000
+v3-slots,linecache.py:updatecache,1,0.000003,0.000003,0.0000
+v3-slots,__init__.py:_checkLevel,5,0.000003,0.000003,0.0000
+v3-slots,__init__.py:createLock,2,0.000003,0.000005,0.0000
+v3-slots,threading.py:_DummyThread,1,0.000003,0.000003,0.0000
+v3-slots,<frozen importlib._bootstrap>:create_module,2,0.000002,0.000019,0.0000
+v3-slots,weakref.py:update,1,0.000002,0.000003,0.0000
+v3-slots,__init__.py:setLevel,1,0.000002,0.000007,0.0000
+v3-slots,warnings.py:deprecated,1,0.000002,0.000002,0.0000
+v3-slots,threading.py:_is_owned,1,0.000002,0.000003,0.0000
+v3-slots,_compiler.py:isstring,8,0.000002,0.000003,0.0000
+v3-slots,warnings.py:__init__,1,0.000002,0.000002,0.0000
+v3-slots,string.py:Template,1,0.000002,0.000002,0.0000
+v3-slots,__future__.py:__init__,10,0.000002,0.000002,0.0000
+v3-slots,<built-in method _winapi.LCMapStringEx>,1,0.000002,0.000002,0.0000
+v3-slots,<method 'isidentifier' of 'str' objects>,11,0.000002,0.000002,0.0000
+v3-slots,types.py:__getattr__,1,0.000002,0.000002,0.0000
+v3-slots,_parser.py:fix_flags,4,0.000002,0.000003,0.0000
+v3-slots,<method 'add' of 'set' objects>,11,0.000002,0.000002,0.0000
+v3-slots,<built-in method sys.intern>,7,0.000002,0.000002,0.0000
+v3-slots,_weakrefset.py:__init__,1,0.000002,0.000002,0.0000
+v3-slots,warnings.py:_showwarnmsg,1,0.000002,0.000040,0.0000
+v3-slots,__init__.py:Filter,1,0.000002,0.000002,0.0000
+v3-slots,__init__.py:Formatter,1,0.000002,0.000002,0.0000
+v3-slots,_compiler.py:_get_iscased,4,0.000002,0.000002,0.0000
+v3-slots,threading.py:_RLock,1,0.000002,0.000002,0.0000
+v3-slots,_parser.py:checkgroupname,4,0.000002,0.000003,0.0000
+v3-slots,<frozen importlib._bootstrap>:exec_module,2,0.000002,0.000004,0.0000
+v3-slots,_parser.py:seek,3,0.000002,0.000003,0.0000
+v3-slots,threading.py:notify_all,1,0.000002,0.000006,0.0000
+v3-slots,<method '__contains__' of 'frozenset' objects>,7,0.000002,0.000002,0.0000
+v3-slots,enum.py:__get__,3,0.000002,0.000002,0.0000
+v3-slots,<method 'setter' of 'property' objects>,4,0.000002,0.000002,0.0000
+v3-slots,<frozen importlib.util>:find_spec,1,0.000002,0.000002,0.0000
+v3-slots,string.py:Formatter,1,0.000002,0.000002,0.0000
+v3-slots,__init__.py:escape,1,0.000002,0.000003,0.0000
+v3-slots,<frozen importlib._bootstrap_external>:get_filename,11,0.000002,0.000002,0.0000
+v3-slots,enum.py:_iter_bits_lsb,3,0.000002,0.000002,0.0000
+v3-slots,warnings.py:catch_warnings,1,0.000002,0.000002,0.0000
+v3-slots,__init__.py:StringTemplateStyle,1,0.000001,0.000001,0.0000
+v3-slots,threading.py:__enter__,1,0.000001,0.000002,0.0000
+v3-slots,threading.py:_set_native_id,1,0.000001,0.000002,0.0000
+v3-slots,threading.py:Semaphore,1,0.000001,0.000001,0.0000
+v3-slots,<method 'items' of 'dict' objects>,6,0.000001,0.000001,0.0000
+v3-slots,<frozen importlib._bootstrap_external>:create_module,10,0.000001,0.000001,0.0000
+v3-slots,<frozen importlib._bootstrap>:has_location,12,0.000001,0.000001,0.0000
+v3-slots,_weakrefset.py:add,1,0.000001,0.000002,0.0000
+v3-slots,__init__.py:_StderrHandler,1,0.000001,0.000001,0.0000
+v3-slots,<method 'update' of 'dict' objects>,1,0.000001,0.000001,0.0000
+v3-slots,__init__.py:FileHandler,1,0.000001,0.000001,0.0000
+v3-slots,__init__.py:addHandler,1,0.000001,0.000002,0.0000
+v3-slots,threading.py:_DeleteDummyThreadOnDel,1,0.000001,0.000001,0.0000
+v3-slots,<built-in method _imp.exec_builtin>,2,0.000001,0.000001,0.0000
+v3-slots,__init__.py:LogRecord,1,0.000001,0.000001,0.0000
+v3-slots,threading.py:_make_invoke_excepthook,1,0.000001,0.000001,0.0000
+v3-slots,threading.py:notify,1,0.000001,0.000004,0.0000
+v3-slots,__init__.py:NullHandler,1,0.000001,0.000001,0.0000
+v3-slots,traceback.py:_ExceptionPrintContext,1,0.000001,0.000001,0.0000
+v3-slots,<built-in method builtins.any>,4,0.000001,0.000001,0.0000
+v3-slots,__init__.py:BufferingFormatter,1,0.000001,0.000001,0.0000
+v3-slots,__init__.py:Filterer,1,0.000001,0.000001,0.0000
+v3-slots,threading.py:__exit__,1,0.000001,0.000001,0.0000
+v3-slots,<method 'partition' of 'str' objects>,4,0.000001,0.000001,0.0000
+v3-slots,<method 'lower' of 'str' objects>,7,0.000001,0.000001,0.0000
+v3-slots,<method 'translate' of 'str' objects>,1,0.000001,0.000001,0.0000
+v3-slots,<frozen importlib._bootstrap>:_handle_fromlist,1,0.000001,0.000001,0.0000
+v3-slots,warnings.py:WarningMessage,1,0.000001,0.000001,0.0000
+v3-slots,threading.py:Timer,1,0.000001,0.000001,0.0000
+v3-slots,__init__.py:RootLogger,1,0.000001,0.000001,0.0000
+v3-slots,threading.py:BoundedSemaphore,1,0.000001,0.000001,0.0000
+v3-slots,<method 'setdefault' of 'dict' objects>,1,0.000001,0.000001,0.0000
+v3-slots,<method 'cast' of 'memoryview' objects>,2,0.000001,0.000001,0.0000
+v3-slots,<frozen importlib._bootstrap_external>:_path_isdir,1,0.000001,0.000010,0.0000
+v3-slots,enum.py:value,3,0.000001,0.000001,0.0000
+v3-slots,__init__.py:PlaceHolder,1,0.000001,0.000001,0.0000
+v3-slots,warnings.py:_OptionError,1,0.000001,0.000001,0.0000
+v3-slots,<built-in method _sre.ascii_tolower>,4,0.000001,0.000001,0.0000
+v3-slots,<built-in method _thread._make_thread_handle>,1,0.000001,0.000001,0.0000
+v3-slots,_compiler.py:_get_charset_prefix,1,0.000001,0.000001,0.0000
+v3-slots,traceback.py:_Sentinel,1,0.000001,0.000001,0.0000
+v3-slots,threading.py:BrokenBarrierError,1,0.000001,0.000001,0.0000
+v3-slots,<method '__enter__' of '_thread.lock' objects>,1,0.000001,0.000001,0.0000
+v3-slots,<frozen importlib._bootstrap>:is_package,2,0.000000,0.000000,0.0000
+v3-slots,__init__.py:disable,1,0.000000,0.000001,0.0000
+v3-slots,warnings.py:_processoptions,1,0.000000,0.000000,0.0000
+v3-slots,threading.py:_MainThread,1,0.000000,0.000000,0.0000
+v3-slots,<built-in method _sre.ascii_iscased>,4,0.000000,0.000000,0.0000
+v3-slots,<built-in method atexit.register>,1,0.000000,0.000000,0.0000
+v3-slots,<method 'acquire' of '_thread.lock' objects>,1,0.000000,0.000000,0.0000
+v3-slots,<lambda>,2,0.000000,0.000000,0.0000
+v3-slots,__init__.py:setFormatter,1,0.000000,0.000000,0.0000
+v3-slots,<method '__exit__' of '_thread.lock' objects>,1,0.000000,0.000000,0.0000
+v3-slots,<built-in method _thread.get_native_id>,1,0.000000,0.000000,0.0000
+v3-slots,<built-in method _thread._get_main_thread_ident>,1,0.000000,0.000000,0.0000
+v3-slots,<method 'values' of 'dict' objects>,1,0.000000,0.000000,0.0000
+v3-slots,<built-in method sys._getframemodulename>,1,0.000000,0.000000,0.0000
+v3-slots,__init__.py:_register_at_fork_reinit_lock,2,0.000000,0.000000,0.0000
+v3-slots,<method 'clear' of 'dict' objects>,1,0.000000,0.000000,0.0000
+v3-slots,<method '__init_subclass__' of 'object' objects>,1,0.000000,0.000000,0.0000
+v3-slots,<built-in method builtins.issubclass>,1,0.000000,0.000000,0.0000
+v4-tempmap,main.py:main,1,5.193964,9.368714,55.3633
+v4-tempmap,<method 'split' of 'bytes' objects>,10000000,1.574017,1.574017,16.7777
+v4-tempmap,stats.py:update,9999589,1.304449,1.304449,13.9043
+v4-tempmap,<method 'get' of 'dict' objects>,10000084,1.294105,1.294105,13.7941
+v4-tempmap,<built-in method _io.open_code>,11,0.003857,0.003857,0.0411
+v4-tempmap,<built-in method nt.stat>,59,0.001447,0.001447,0.0154
+v4-tempmap,<built-in method marshal.loads>,11,0.001041,0.001041,0.0111
+v4-tempmap,main.py:build_temp_map,1,0.001003,0.001249,0.0107
+v4-tempmap,<frozen importlib._bootstrap_external>:_path_join,163,0.000632,0.000922,0.0067
+v4-tempmap,_parser.py:_parse,29,0.000508,0.001087,0.0054
+v4-tempmap,<method 'read' of '_io.BufferedReader' objects>,11,0.000436,0.000436,0.0046
+v4-tempmap,<built-in method builtins.__build_class__>,44,0.000390,0.001827,0.0042
+v4-tempmap,stats.py:__repr__,411,0.000359,0.000462,0.0038
+v4-tempmap,_compiler.py:_optimize_charset,20,0.000300,0.000381,0.0032
+v4-tempmap,<method '__exit__' of '_io._IOBase' objects>,12,0.000273,0.000273,0.0029
+v4-tempmap,<module>,11,0.000272,9.368796,0.0029
+v4-tempmap,<method 'encode' of 'str' objects>,1999,0.000246,0.000246,0.0026
+v4-tempmap,_compiler.py:_compile,61,0.000207,0.000746,0.0022
+v4-tempmap,<frozen importlib._bootstrap_external>:find_spec,42,0.000205,0.002494,0.0022
+v4-tempmap,<built-in method builtins.len>,1021,0.000119,0.000131,0.0013
+v4-tempmap,<method 'append' of 'list' objects>,868,0.000111,0.000111,0.0012
+v4-tempmap,stats.py:mean,411,0.000103,0.000103,0.0011
+v4-tempmap,_parser.py:__getitem__,349,0.000092,0.000131,0.0010
+v4-tempmap,_parser.py:get,431,0.000091,0.000146,0.0010
+v4-tempmap,<frozen importlib._bootstrap_external>:get_code,11,0.000088,0.006136,0.0009
+v4-tempmap,<built-in method builtins.exec>,12,0.000086,9.381588,0.0009
+v4-tempmap,<built-in method _io.open>,1,0.000085,0.000085,0.0009
+v4-tempmap,<built-in method nt.listdir>,1,0.000081,0.000081,0.0009
+v4-tempmap,_parser.py:_parse_sub,20,0.000079,0.001117,0.0008
+v4-tempmap,_parser.py:getwidth,74,0.000073,0.000092,0.0008
+v4-tempmap,<method 'endswith' of 'str' objects>,553,0.000070,0.000070,0.0007
+v4-tempmap,<frozen importlib._bootstrap_external>:_get_spec,20,0.000069,0.002486,0.0007
+v4-tempmap,_parser.py:__next,512,0.000067,0.000067,0.0007
+v4-tempmap,<method 'rstrip' of 'str' objects>,510,0.000066,0.000066,0.0007
+v4-tempmap,<method 'startswith' of 'str' objects>,439,0.000066,0.000066,0.0007
+v4-tempmap,<method 'decode' of 'bytes' objects>,411,0.000064,0.000064,0.0007
+v4-tempmap,<built-in method builtins.eval>,1,0.000063,0.000063,0.0007
+v4-tempmap,<frozen importlib._bootstrap>:_find_spec,12,0.000059,0.002626,0.0006
+v4-tempmap,<built-in method builtins.isinstance>,470,0.000056,0.000056,0.0006
+v4-tempmap,<built-in method builtins.sorted>,2,0.000055,0.000060,0.0006
+v4-tempmap,<frozen importlib._bootstrap>:_find_and_load,12,0.000054,0.012156,0.0006
+v4-tempmap,<frozen importlib._bootstrap>:acquire,14,0.000053,0.000162,0.0006
+v4-tempmap,<method 'join' of 'str' objects>,188,0.000052,0.000064,0.0006
+v4-tempmap,<frozen importlib._bootstrap_external>:cache_from_source,21,0.000052,0.000304,0.0005
+v4-tempmap,<method 'write' of '_io.TextIOWrapper' objects>,2,0.000050,0.000050,0.0005
+v4-tempmap,__init__.py:namedtuple,1,0.000046,0.000134,0.0005
+v4-tempmap,stats.py:__init__,411,0.000039,0.000039,0.0004
+v4-tempmap,<frozen importlib._bootstrap>:_get_module_lock,14,0.000038,0.000057,0.0004
+v4-tempmap,<frozen importlib._bootstrap_external>:get_data,11,0.000037,0.004442,0.0004
+v4-tempmap,<frozen importlib._bootstrap>:_init_module_attrs,12,0.000035,0.000242,0.0004
+v4-tempmap,__init__.py:_compile,4,0.000034,0.002067,0.0004
+v4-tempmap,<frozen importlib._bootstrap>:__enter__,58,0.000034,0.000214,0.0004
+v4-tempmap,<frozen importlib._bootstrap>:_load_unlocked,12,0.000034,0.011901,0.0004
+v4-tempmap,<frozen importlib._bootstrap_external>:_path_stat,59,0.000031,0.001479,0.0003
+v4-tempmap,<frozen importlib._bootstrap>:__init__,64,0.000031,0.000015,0.0003
+v4-tempmap,<genexpr>,78,0.000031,0.000026,0.0003
+v4-tempmap,_compiler.py:_mk_bitmap,6,0.000031,0.000036,0.0003
+v4-tempmap,<frozen importlib._bootstrap_external>:spec_from_file_location,10,0.000030,0.000077,0.0003
+v4-tempmap,<frozen importlib._bootstrap>:_find_and_load_unlocked,12,0.000028,0.012108,0.0003
+v4-tempmap,<frozen importlib._bootstrap>:release,14,0.000026,0.000039,0.0003
+v4-tempmap,<frozen importlib._bootstrap_external>:_path_split,21,0.000025,0.000071,0.0003
+v4-tempmap,_parser.py:__len__,131,0.000025,0.000036,0.0003
+v4-tempmap,<frozen importlib._bootstrap>:setdefault,14,0.000025,0.000060,0.0003
+v4-tempmap,_parser.py:match,181,0.000024,0.000031,0.0003
+v4-tempmap,__init__.py:__init__,14,0.000023,0.000019,0.0002
+v4-tempmap,<frozen importlib._bootstrap_external>:exec_module,10,0.000023,0.011861,0.0002
+v4-tempmap,<frozen importlib._bootstrap_external>:_compile_bytecode,11,0.000023,0.001071,0.0002
+v4-tempmap,<frozen importlib._bootstrap>:_verbose_message,168,0.000023,0.000023,0.0002
+v4-tempmap,<frozen importlib._bootstrap_external>:_classify_pyc,11,0.000022,0.000040,0.0002
+v4-tempmap,<built-in method builtins.max>,37,0.000022,0.000048,0.0002
+v4-tempmap,<method 'rpartition' of 'str' objects>,81,0.000020,0.000020,0.0002
+v4-tempmap,_compiler.py:_compile_charset,20,0.000020,0.000029,0.0002
+v4-tempmap,<frozen importlib._bootstrap>:__exit__,58,0.000020,0.000040,0.0002
+v4-tempmap,<frozen importlib._bootstrap_external>:_path_isabs,11,0.000019,0.000041,0.0002
+v4-tempmap,threading.py:__init__,4,0.000019,0.000038,0.0002
+v4-tempmap,<frozen importlib._bootstrap_external>:_unpack_uint32,33,0.000019,0.000030,0.0002
+v4-tempmap,<frozen importlib._bootstrap>:module_from_spec,12,0.000019,0.000293,0.0002
+v4-tempmap,_parser.py:_escape,21,0.000019,0.000028,0.0002
+v4-tempmap,_parser.py:tell,76,0.000019,0.000027,0.0002
+v4-tempmap,_compiler.py:_compile_info,4,0.000019,0.000070,0.0002
+v4-tempmap,<method 'disable' of '_lsprof.Profiler' objects>,1,0.000019,0.000019,0.0002
+v4-tempmap,<frozen importlib._bootstrap>:__new__,14,0.000018,0.000024,0.0002
+v4-tempmap,<frozen runpy>:_get_module_details,1,0.000017,0.012725,0.0002
+v4-tempmap,_compiler.py:_code,4,0.000017,0.000834,0.0002
+v4-tempmap,_compiler.py:compile,4,0.000017,0.002001,0.0002
+v4-tempmap,_parser.py:append,69,0.000017,0.000027,0.0002
+v4-tempmap,<built-in method builtins.min>,138,0.000016,0.000016,0.0002
+v4-tempmap,<built-in method builtins.getattr>,70,0.000016,0.000016,0.0002
+v4-tempmap,<built-in method _warnings.warn>,1,0.000016,0.000055,0.0002
+v4-tempmap,_parser.py:__init__,70,0.000015,0.000010,0.0002
+v4-tempmap,<built-in method _imp.is_builtin>,12,0.000015,0.000015,0.0002
+v4-tempmap,<built-in method _imp.create_builtin>,2,0.000015,0.000015,0.0002
+v4-tempmap,<frozen importlib._bootstrap_external>:_path_importer_cache,39,0.000014,0.000071,0.0002
+v4-tempmap,_parser.py:parse,4,0.000014,0.001140,0.0002
+v4-tempmap,<built-in method builtins.dir>,1,0.000014,0.000014,0.0001
+v4-tempmap,<frozen importlib._bootstrap>:_call_with_frames_removed,26,0.000014,0.011393,0.0001
+v4-tempmap,<frozen importlib._bootstrap_external>:_get_cached,10,0.000014,0.000176,0.0001
+v4-tempmap,<frozen importlib._bootstrap>:find_spec,22,0.000013,0.000034,0.0001
+v4-tempmap,<frozen importlib._bootstrap_external>:_validate_timestamp_pyc,11,0.000013,0.000029,0.0001
+v4-tempmap,<frozen importlib._bootstrap_external>:_check_name_wrapper,11,0.000013,0.000014,0.0001
+v4-tempmap,<frozen importlib._bootstrap_external>:_path_is_mode_type,15,0.000013,0.000426,0.0001
+v4-tempmap,<built-in method nt._path_splitroot>,11,0.000012,0.000012,0.0001
+v4-tempmap,<frozen importlib._bootstrap_external>:_relax_case,32,0.000012,0.000012,0.0001
+v4-tempmap,_compiler.py:_simple,26,0.000012,0.000034,0.0001
+v4-tempmap,<frozen importlib._bootstrap_external>:_fill_cache,1,0.000012,0.000097,0.0001
+v4-tempmap,__init__.py:basicConfig,1,0.000011,0.000039,0.0001
+v4-tempmap,<built-in method builtins.hasattr>,36,0.000011,0.000011,0.0001
+v4-tempmap,<frozen importlib._bootstrap>:cb,12,0.000011,0.000016,0.0001
+v4-tempmap,<frozen importlib._bootstrap_external>:_path_isfile,14,0.000011,0.000428,0.0001
+v4-tempmap,_parser.py:opengroup,13,0.000010,0.000021,0.0001
+v4-tempmap,_compiler.py:_bytes_to_codes,2,0.000010,0.000015,0.0001
+v4-tempmap,<method 'find' of 'bytearray' objects>,60,0.000010,0.000010,0.0001
+v4-tempmap,<frozen importlib._bootstrap>:_new_module,10,0.000010,0.000010,0.0001
+v4-tempmap,enum.py:__and__,4,0.000009,0.000024,0.0001
+v4-tempmap,<frozen importlib._bootstrap>:remove,14,0.000009,0.000013,0.0001
+v4-tempmap,enum.py:_missing_,1,0.000009,0.000024,0.0001
+v4-tempmap,_parser.py:_uniq,11,0.000009,0.000016,0.0001
+v4-tempmap,<frozen importlib._bootstrap_external>:path_stats,11,0.000009,0.000307,0.0001
+v4-tempmap,enum.py:__new__,5,0.000009,0.000032,0.0001
+v4-tempmap,<built-in method builtins.setattr>,43,0.000009,0.000009,0.0001
+v4-tempmap,<built-in method _imp.release_lock>,58,0.000009,0.000009,0.0001
+v4-tempmap,threading.py:Thread,1,0.000009,0.000009,0.0001
+v4-tempmap,<method 'rfind' of 'str' objects>,42,0.000009,0.000009,0.0001
+v4-tempmap,<frozen importlib._bootstrap_external>:_path_hooks,1,0.000008,0.000056,0.0001
+v4-tempmap,__init__.py:LoggerAdapter,1,0.000008,0.000008,0.0001
+v4-tempmap,<built-in method builtins.ord>,75,0.000008,0.000008,0.0001
+v4-tempmap,_parser.py:closegroup,13,0.000008,0.000065,0.0001
+v4-tempmap,<built-in method from_bytes>,33,0.000008,0.000008,0.0001
+v4-tempmap,<frozen runpy>:run_module,1,0.000008,9.381541,0.0001
+v4-tempmap,<method 'search' of 're.Pattern' objects>,2,0.000008,0.000008,0.0001
+v4-tempmap,string.py:__init_subclass__,1,0.000007,0.000796,0.0001
+v4-tempmap,<method '__exit__' of '_thread.RLock' objects>,34,0.000007,0.000007,0.0001
+v4-tempmap,<method 'pop' of 'dict' objects>,28,0.000007,0.000007,0.0001
+v4-tempmap,<built-in method _imp.acquire_lock>,58,0.000007,0.000007,0.0001
+v4-tempmap,<frozen importlib._bootstrap>:cached,21,0.000007,0.000183,0.0001
+v4-tempmap,enum.py:_get_value,15,0.000007,0.000011,0.0001
+v4-tempmap,<method 'extend' of 'list' objects>,14,0.000007,0.000008,0.0001
+v4-tempmap,_parser.py:groups,34,0.000007,0.000009,0.0001
+v4-tempmap,<built-in method fromkeys>,11,0.000007,0.000007,0.0001
+v4-tempmap,_compiler.py:_get_literal_prefix,3,0.000007,0.000010,0.0001
+v4-tempmap,enum.py:__call__,5,0.000007,0.000039,0.0001
+v4-tempmap,_parser.py:getuntil,4,0.000007,0.000010,0.0001
+v4-tempmap,linecache.py:getlines,1,0.000006,0.000010,0.0001
+v4-tempmap,<frozen importlib._bootstrap_external>:__init__,11,0.000006,0.000013,0.0001
+v4-tempmap,<frozen importlib._bootstrap>:parent,16,0.000006,0.000010,0.0001
+v4-tempmap,weakref.py:__init__,1,0.000006,0.000009,0.0001
+v4-tempmap,<built-in method __new__ of type object at 0x00007FFD039C48B0>,15,0.000006,0.000006,0.0001
+v4-tempmap,stats.py:StationStats,1,0.000006,0.000006,0.0001
+v4-tempmap,traceback.py:StackSummary,1,0.000006,0.000006,0.0001
+v4-tempmap,<built-in method _sre.compile>,4,0.000006,0.000006,0.0001
+v4-tempmap,traceback.py:FrameSummary,1,0.000006,0.000006,0.0001
+v4-tempmap,_parser.py:__setitem__,27,0.000006,0.000007,0.0001
+v4-tempmap,<frozen runpy>:_run_code,1,0.000005,9.368808,0.0001
+v4-tempmap,traceback.py:TracebackException,1,0.000005,0.000005,0.0001
+v4-tempmap,<built-in method nt.fspath>,32,0.000005,0.000005,0.0001
+v4-tempmap,<frozen importlib._bootstrap>:spec_from_loader,2,0.000005,0.000012,0.0001
+v4-tempmap,__init__.py:Handler,1,0.000005,0.000005,0.0001
+v4-tempmap,<built-in method _sre.unicode_iscased>,36,0.000005,0.000005,0.0001
+v4-tempmap,enum.py:__or__,1,0.000005,0.000040,0.0001
+v4-tempmap,<frozen importlib._bootstrap_external>:_path_abspath,11,0.000005,0.000046,0.0001
+v4-tempmap,<built-in method _sre.unicode_tolower>,40,0.000005,0.000005,0.0001
+v4-tempmap,<built-in method _thread.get_ident>,28,0.000005,0.000005,0.0001
+v4-tempmap,<built-in method builtins.__import__>,3,0.000005,0.012159,0.0001
+v4-tempmap,__init__.py:Logger,1,0.000005,0.000005,0.0001
+v4-tempmap,__init__.py:StreamHandler,1,0.000005,0.000005,0.0001
+v4-tempmap,<built-in method _imp.find_frozen>,10,0.000005,0.000005,0.0001
+v4-tempmap,<method 'replace' of 'str' objects>,13,0.000005,0.000005,0.0000
+v4-tempmap,<frozen importlib._bootstrap>:_requires_builtin_wrapper,2,0.000004,0.000005,0.0000
+v4-tempmap,<frozen zipimport>:__init__,1,0.000004,0.000021,0.0000
+v4-tempmap,_parser.py:_parse_flags,2,0.000004,0.000005,0.0000
+v4-tempmap,warnings.py:_formatwarnmsg_impl,1,0.000004,0.000016,0.0000
+v4-tempmap,threading.py:Condition,1,0.000004,0.000004,0.0000
+v4-tempmap,<method 'translate' of 'bytearray' objects>,6,0.000004,0.000004,0.0000
+v4-tempmap,<frozen importlib._bootstrap_external>:path_hook_for_FileFinder,1,0.000004,0.000027,0.0000
+v4-tempmap,_compiler.py:_combine_flags,15,0.000004,0.000004,0.0000
+v4-tempmap,<built-in method _weakref._remove_dead_weakref>,14,0.000004,0.000004,0.0000
+v4-tempmap,threading.py:RLock,4,0.000004,0.000004,0.0000
+v4-tempmap,__init__.py:Manager,1,0.000004,0.000004,0.0000
+v4-tempmap,threading.py:set,1,0.000004,0.000013,0.0000
+v4-tempmap,__init__.py:compile,4,0.000004,0.002070,0.0000
+v4-tempmap,__init__.py:validate,2,0.000004,0.000011,0.0000
+v4-tempmap,<method 'pop' of 'list' objects>,16,0.000004,0.000004,0.0000
+v4-tempmap,__init__.py:_addHandlerRef,2,0.000003,0.000004,0.0000
+v4-tempmap,warnings.py:_showwarnmsg_impl,1,0.000003,0.000035,0.0000
+v4-tempmap,<method 'remove' of 'list' objects>,14,0.000003,0.000003,0.0000
+v4-tempmap,__init__.py:_clear_cache,1,0.000003,0.000004,0.0000
+v4-tempmap,__future__.py:_Feature,1,0.000003,0.000003,0.0000
+v4-tempmap,_compiler.py:_generate_overlap_table,2,0.000003,0.000004,0.0000
+v4-tempmap,<frozen importlib._bootstrap>:_lock_unlock_module,2,0.000003,0.000026,0.0000
+v4-tempmap,__init__.py:createLock,2,0.000003,0.000005,0.0000
+v4-tempmap,<method 'tolist' of 'memoryview' objects>,2,0.000003,0.000003,0.0000
+v4-tempmap,<built-in method _imp._fix_co_filename>,11,0.000003,0.000003,0.0000
+v4-tempmap,<built-in method _thread.allocate_lock>,12,0.000003,0.000003,0.0000
+v4-tempmap,__init__.py:StrFormatStyle,1,0.000003,0.000805,0.0000
+v4-tempmap,__init__.py:setLevel,1,0.000003,0.000007,0.0000
+v4-tempmap,threading.py:Barrier,1,0.000003,0.000003,0.0000
+v4-tempmap,warnings.py:_formatwarnmsg,1,0.000003,0.000019,0.0000
+v4-tempmap,<method 'format' of 'str' objects>,1,0.000003,0.000003,0.0000
+v4-tempmap,enum.py:_iter_member_by_def_,3,0.000003,0.000012,0.0000
+v4-tempmap,<built-in method time.time_ns>,1,0.000003,0.000003,0.0000
+v4-tempmap,_colorize.py:ANSIColors,1,0.000003,0.000003,0.0000
+v4-tempmap,__init__.py:PercentStyle,1,0.000003,0.000524,0.0000
+v4-tempmap,warnings.py:deprecated,1,0.000003,0.000003,0.0000
+v4-tempmap,<built-in method sys.intern>,7,0.000003,0.000003,0.0000
+v4-tempmap,_weakrefset.py:__init__,1,0.000003,0.000003,0.0000
+v4-tempmap,enum.py:_iter_member_by_value_,3,0.000003,0.000005,0.0000
+v4-tempmap,<frozen ntpath>:normcase,1,0.000002,0.000006,0.0000
+v4-tempmap,linecache.py:updatecache,1,0.000002,0.000003,0.0000
+v4-tempmap,<built-in method _winapi.LCMapStringEx>,1,0.000002,0.000002,0.0000
+v4-tempmap,_compiler.py:isstring,8,0.000002,0.000003,0.0000
+v4-tempmap,threading.py:Event,1,0.000002,0.000002,0.0000
+v4-tempmap,<frozen importlib._bootstrap>:create_module,2,0.000002,0.000019,0.0000
+v4-tempmap,__init__.py:_checkLevel,5,0.000002,0.000003,0.0000
+v4-tempmap,string.py:Template,1,0.000002,0.000002,0.0000
+v4-tempmap,threading.py:_DummyThread,1,0.000002,0.000002,0.0000
+v4-tempmap,<method 'isidentifier' of 'str' objects>,11,0.000002,0.000002,0.0000
+v4-tempmap,weakref.py:update,1,0.000002,0.000003,0.0000
+v4-tempmap,__init__.py:Filter,1,0.000002,0.000002,0.0000
+v4-tempmap,__init__.py:Formatter,1,0.000002,0.000002,0.0000
+v4-tempmap,threading.py:_is_owned,1,0.000002,0.000003,0.0000
+v4-tempmap,<method 'add' of 'set' objects>,11,0.000002,0.000002,0.0000
+v4-tempmap,<frozen importlib.util>:find_spec,1,0.000002,0.000002,0.0000
+v4-tempmap,threading.py:_RLock,1,0.000002,0.000002,0.0000
+v4-tempmap,_parser.py:fix_flags,4,0.000002,0.000002,0.0000
+v4-tempmap,_parser.py:checkgroupname,4,0.000002,0.000003,0.0000
+v4-tempmap,_compiler.py:_get_iscased,4,0.000002,0.000002,0.0000
+v4-tempmap,_parser.py:seek,3,0.000002,0.000003,0.0000
+v4-tempmap,linecache.py:getline,1,0.000002,0.000012,0.0000
+v4-tempmap,warnings.py:__init__,1,0.000002,0.000002,0.0000
+v4-tempmap,threading.py:__enter__,1,0.000002,0.000002,0.0000
+v4-tempmap,__future__.py:__init__,10,0.000002,0.000002,0.0000
+v4-tempmap,<method '__contains__' of 'frozenset' objects>,7,0.000002,0.000002,0.0000
+v4-tempmap,types.py:__getattr__,1,0.000002,0.000002,0.0000
+v4-tempmap,string.py:Formatter,1,0.000002,0.000002,0.0000
+v4-tempmap,threading.py:notify_all,1,0.000002,0.000006,0.0000
+v4-tempmap,warnings.py:_showwarnmsg,1,0.000002,0.000037,0.0000
+v4-tempmap,enum.py:__get__,3,0.000002,0.000002,0.0000
+v4-tempmap,<method 'setter' of 'property' objects>,4,0.000002,0.000002,0.0000
+v4-tempmap,<frozen importlib._bootstrap_external>:create_module,10,0.000001,0.000001,0.0000
+v4-tempmap,enum.py:_iter_bits_lsb,3,0.000001,0.000002,0.0000
+v4-tempmap,__init__.py:StringTemplateStyle,1,0.000001,0.000001,0.0000
+v4-tempmap,warnings.py:catch_warnings,1,0.000001,0.000001,0.0000
+v4-tempmap,<method 'update' of 'dict' objects>,1,0.000001,0.000001,0.0000
+v4-tempmap,<frozen importlib._bootstrap_external>:get_filename,11,0.000001,0.000001,0.0000
+v4-tempmap,_weakrefset.py:add,1,0.000001,0.000002,0.0000
+v4-tempmap,__init__.py:BufferingFormatter,1,0.000001,0.000001,0.0000
+v4-tempmap,__init__.py:escape,1,0.000001,0.000002,0.0000
+v4-tempmap,__init__.py:FileHandler,1,0.000001,0.000001,0.0000
+v4-tempmap,threading.py:notify,1,0.000001,0.000004,0.0000
+v4-tempmap,traceback.py:_ExceptionPrintContext,1,0.000001,0.000001,0.0000
+v4-tempmap,threading.py:_set_native_id,1,0.000001,0.000002,0.0000
+v4-tempmap,<method 'items' of 'dict' objects>,6,0.000001,0.000001,0.0000
+v4-tempmap,<method 'lower' of 'str' objects>,7,0.000001,0.000001,0.0000
+v4-tempmap,<frozen importlib._bootstrap>:_handle_fromlist,1,0.000001,0.000002,0.0000
+v4-tempmap,<frozen importlib._bootstrap>:exec_module,2,0.000001,0.000003,0.0000
+v4-tempmap,<frozen importlib._bootstrap>:has_location,12,0.000001,0.000001,0.0000
+v4-tempmap,__init__.py:LogRecord,1,0.000001,0.000001,0.0000
+v4-tempmap,__init__.py:addHandler,1,0.000001,0.000002,0.0000
+v4-tempmap,__init__.py:NullHandler,1,0.000001,0.000001,0.0000
+v4-tempmap,threading.py:__exit__,1,0.000001,0.000001,0.0000
+v4-tempmap,threading.py:Timer,1,0.000001,0.000001,0.0000
+v4-tempmap,<method 'partition' of 'str' objects>,4,0.000001,0.000001,0.0000
+v4-tempmap,__init__.py:_StderrHandler,1,0.000001,0.000001,0.0000
+v4-tempmap,threading.py:Semaphore,1,0.000001,0.000001,0.0000
+v4-tempmap,<method 'translate' of 'str' objects>,1,0.000001,0.000001,0.0000
+v4-tempmap,__init__.py:Filterer,1,0.000001,0.000001,0.0000
+v4-tempmap,threading.py:_make_invoke_excepthook,1,0.000001,0.000001,0.0000
+v4-tempmap,threading.py:_DeleteDummyThreadOnDel,1,0.000001,0.000001,0.0000
+v4-tempmap,threading.py:BoundedSemaphore,1,0.000001,0.000001,0.0000
+v4-tempmap,__init__.py:RootLogger,1,0.000001,0.000001,0.0000
+v4-tempmap,<method 'setdefault' of 'dict' objects>,1,0.000001,0.000001,0.0000
+v4-tempmap,<method 'cast' of 'memoryview' objects>,2,0.000001,0.000001,0.0000
+v4-tempmap,<built-in method _imp.exec_builtin>,2,0.000001,0.000001,0.0000
+v4-tempmap,<frozen importlib._bootstrap_external>:_path_isdir,1,0.000001,0.000010,0.0000
+v4-tempmap,enum.py:value,3,0.000001,0.000001,0.0000
+v4-tempmap,warnings.py:WarningMessage,1,0.000001,0.000001,0.0000
+v4-tempmap,<built-in method _sre.ascii_tolower>,4,0.000001,0.000001,0.0000
+v4-tempmap,<built-in method builtins.any>,4,0.000001,0.000001,0.0000
+v4-tempmap,traceback.py:_Sentinel,1,0.000001,0.000001,0.0000
+v4-tempmap,warnings.py:_OptionError,1,0.000001,0.000001,0.0000
+v4-tempmap,<built-in method _sre.ascii_iscased>,4,0.000001,0.000001,0.0000
+v4-tempmap,__init__.py:PlaceHolder,1,0.000001,0.000001,0.0000
+v4-tempmap,<built-in method atexit.register>,1,0.000001,0.000001,0.0000
+v4-tempmap,<built-in method _thread._make_thread_handle>,1,0.000001,0.000001,0.0000
+v4-tempmap,<frozen importlib._bootstrap>:is_package,2,0.000000,0.000000,0.0000
+v4-tempmap,<lambda>,2,0.000000,0.000000,0.0000
+v4-tempmap,_compiler.py:_get_charset_prefix,1,0.000000,0.000001,0.0000
+v4-tempmap,__init__.py:disable,1,0.000000,0.000001,0.0000
+v4-tempmap,warnings.py:_processoptions,1,0.000000,0.000000,0.0000
+v4-tempmap,threading.py:_MainThread,1,0.000000,0.000000,0.0000
+v4-tempmap,<method 'acquire' of '_thread.lock' objects>,1,0.000000,0.000000,0.0000
+v4-tempmap,<method '__enter__' of '_thread.lock' objects>,1,0.000000,0.000000,0.0000
+v4-tempmap,<method 'values' of 'dict' objects>,1,0.000000,0.000000,0.0000
+v4-tempmap,__init__.py:setFormatter,1,0.000000,0.000000,0.0000
+v4-tempmap,__init__.py:_register_at_fork_reinit_lock,2,0.000000,0.000000,0.0000
+v4-tempmap,threading.py:BrokenBarrierError,1,0.000000,0.000000,0.0000
+v4-tempmap,<method '__exit__' of '_thread.lock' objects>,1,0.000000,0.000000,0.0000
+v4-tempmap,<built-in method _thread.get_native_id>,1,0.000000,0.000000,0.0000
+v4-tempmap,<built-in method _thread._get_main_thread_ident>,1,0.000000,0.000000,0.0000
+v4-tempmap,<built-in method sys._getframemodulename>,1,0.000000,0.000000,0.0000
+v4-tempmap,<method 'clear' of 'dict' objects>,1,0.000000,0.000000,0.0000
+v4-tempmap,<method '__init_subclass__' of 'object' objects>,1,0.000000,0.000000,0.0000
+v4-tempmap,<built-in method builtins.issubclass>,1,0.000000,0.000000,0.0000
+v5-chunks,main.py:main,1,3.419051,6.498446,52.4987
+v5-chunks,<method 'split' of 'bytes' objects>,10000000,1.462928,1.462928,22.4629
+v5-chunks,<method 'append' of 'list' objects>,10000457,0.853093,0.853093,13.0990
+v5-chunks,<method 'readlines' of '_io._IOBase' objects>,18,0.516255,0.516255,7.9270
+v5-chunks,<built-in method builtins.max>,7024,0.074602,0.074629,1.1455
+v5-chunks,<built-in method builtins.min>,7125,0.071281,0.071281,1.0945
+v5-chunks,<built-in method builtins.sum>,6987,0.069119,0.069119,1.0613
+v5-chunks,<method 'clear' of 'list' objects>,6987,0.015202,0.015202,0.2334
+v5-chunks,stats.py:from_values,6987,0.008722,0.227186,0.1339
+v5-chunks,<built-in method _io.open_code>,11,0.004495,0.004495,0.0690
+v5-chunks,stats.py:__init__,6987,0.002800,0.002800,0.0430
+v5-chunks,<built-in method nt.stat>,59,0.001571,0.001571,0.0241
+v5-chunks,stats.py:merge,6576,0.001472,0.001472,0.0226
+v5-chunks,<method 'get' of 'dict' objects>,7071,0.001286,0.001286,0.0197
+v5-chunks,<built-in method marshal.loads>,11,0.001152,0.001152,0.0177
+v5-chunks,main.py:build_temp_map,1,0.000951,0.001214,0.0146
+v5-chunks,<built-in method builtins.len>,8008,0.000830,0.000843,0.0128
+v5-chunks,<frozen importlib._bootstrap_external>:_path_join,163,0.000660,0.000965,0.0101
+v5-chunks,<method 'read' of '_io.BufferedReader' objects>,11,0.000470,0.000470,0.0072
+v5-chunks,<module>,11,0.000443,6.498683,0.0068
+v5-chunks,<built-in method builtins.__build_class__>,44,0.000410,0.001869,0.0063
+v5-chunks,_parser.py:_parse,29,0.000361,0.001130,0.0055
+v5-chunks,stats.py:__repr__,411,0.000326,0.000440,0.0050
+v5-chunks,_compiler.py:_optimize_charset,20,0.000304,0.000385,0.0047
+v5-chunks,<method '__exit__' of '_io._IOBase' objects>,12,0.000266,0.000266,0.0041
+v5-chunks,<method 'encode' of 'str' objects>,1999,0.000264,0.000264,0.0040
+v5-chunks,_compiler.py:_compile,61,0.000214,0.000767,0.0033
+v5-chunks,<frozen importlib._bootstrap_external>:find_spec,42,0.000213,0.002630,0.0033
+v5-chunks,_parser.py:_uniq,11,0.000187,0.000195,0.0029
+v5-chunks,stats.py:mean,411,0.000115,0.000115,0.0018
+v5-chunks,_parser.py:__getitem__,349,0.000098,0.000138,0.0015
+v5-chunks,<frozen importlib._bootstrap_external>:get_code,11,0.000093,0.006974,0.0014
+v5-chunks,_parser.py:get,431,0.000088,0.000145,0.0014
+v5-chunks,<built-in method builtins.exec>,12,0.000084,6.512633,0.0013
+v5-chunks,_parser.py:_parse_sub,20,0.000078,0.001159,0.0012
+v5-chunks,<built-in method nt.listdir>,1,0.000077,0.000077,0.0012
+v5-chunks,<built-in method builtins.eval>,1,0.000072,0.000073,0.0011
+v5-chunks,<method 'endswith' of 'str' objects>,553,0.000072,0.000072,0.0011
+v5-chunks,_parser.py:getwidth,74,0.000072,0.000092,0.0011
+v5-chunks,<method 'rstrip' of 'str' objects>,510,0.000071,0.000071,0.0011
+v5-chunks,<built-in method _io.open>,1,0.000069,0.000069,0.0011
+v5-chunks,_parser.py:__next,512,0.000069,0.000069,0.0011
+v5-chunks,<method 'startswith' of 'str' objects>,439,0.000067,0.000067,0.0010
+v5-chunks,<frozen importlib._bootstrap_external>:_get_spec,20,0.000064,0.002623,0.0010
+v5-chunks,<method 'decode' of 'bytes' objects>,411,0.000063,0.000063,0.0010
+v5-chunks,<method 'write' of '_io.TextIOWrapper' objects>,2,0.000062,0.000062,0.0010
+v5-chunks,<frozen importlib._bootstrap>:_find_spec,12,0.000062,0.002767,0.0009
+v5-chunks,<method 'join' of 'str' objects>,188,0.000062,0.000065,0.0009
+v5-chunks,<frozen importlib._bootstrap>:_find_and_load,12,0.000058,0.013303,0.0009
+v5-chunks,<frozen importlib._bootstrap>:acquire,14,0.000057,0.000172,0.0009
+v5-chunks,<frozen importlib._bootstrap_external>:cache_from_source,21,0.000056,0.000322,0.0009
+v5-chunks,<built-in method builtins.isinstance>,470,0.000056,0.000056,0.0009
+v5-chunks,<built-in method builtins.sorted>,2,0.000056,0.000063,0.0009
+v5-chunks,__init__.py:namedtuple,1,0.000049,0.000138,0.0008
+v5-chunks,<frozen importlib._bootstrap>:_get_module_lock,14,0.000039,0.000060,0.0006
+v5-chunks,__init__.py:_compile,4,0.000039,0.002143,0.0006
+v5-chunks,<frozen importlib._bootstrap_external>:get_data,11,0.000039,0.005124,0.0006
+v5-chunks,<frozen importlib._bootstrap>:_init_module_attrs,12,0.000037,0.000259,0.0006
+v5-chunks,<frozen importlib._bootstrap>:__enter__,58,0.000036,0.000227,0.0005
+v5-chunks,<frozen importlib._bootstrap>:__init__,64,0.000034,0.000016,0.0005
+v5-chunks,<frozen importlib._bootstrap>:_load_unlocked,12,0.000034,0.013051,0.0005
+v5-chunks,<frozen importlib._bootstrap_external>:spec_from_file_location,10,0.000031,0.000080,0.0005
+v5-chunks,_compiler.py:_mk_bitmap,6,0.000031,0.000035,0.0005
+v5-chunks,<frozen importlib._bootstrap_external>:_path_stat,59,0.000031,0.001602,0.0005
+v5-chunks,<frozen importlib._bootstrap>:_find_and_load_unlocked,12,0.000029,0.013257,0.0004
+v5-chunks,<method 'rpartition' of 'str' objects>,81,0.000027,0.000027,0.0004
+v5-chunks,<frozen importlib._bootstrap>:release,14,0.000027,0.000042,0.0004
+v5-chunks,<frozen importlib._bootstrap_external>:_path_split,21,0.000026,0.000073,0.0004
+v5-chunks,<frozen importlib._bootstrap>:setdefault,14,0.000026,0.000064,0.0004
+v5-chunks,<frozen importlib._bootstrap>:_verbose_message,168,0.000026,0.000026,0.0004
+v5-chunks,_parser.py:__len__,131,0.000026,0.000037,0.0004
+v5-chunks,<frozen importlib._bootstrap_external>:exec_module,10,0.000025,0.013012,0.0004
+v5-chunks,_parser.py:match,181,0.000024,0.000031,0.0004
+v5-chunks,__init__.py:__init__,14,0.000024,0.000019,0.0004
+v5-chunks,<frozen importlib._bootstrap_external>:_classify_pyc,11,0.000023,0.000041,0.0004
+v5-chunks,<genexpr>,78,0.000023,0.000027,0.0003
+v5-chunks,<frozen importlib._bootstrap_external>:_compile_bytecode,11,0.000021,0.001181,0.0003
+v5-chunks,<frozen importlib._bootstrap>:module_from_spec,12,0.000021,0.000313,0.0003
+v5-chunks,_compiler.py:_compile_charset,20,0.000021,0.000032,0.0003
+v5-chunks,threading.py:__init__,4,0.000021,0.000039,0.0003
+v5-chunks,_parser.py:tell,76,0.000020,0.000028,0.0003
+v5-chunks,_parser.py:_escape,21,0.000020,0.000030,0.0003
+v5-chunks,<frozen importlib._bootstrap>:__exit__,58,0.000020,0.000042,0.0003
+v5-chunks,<frozen importlib._bootstrap_external>:_unpack_uint32,33,0.000019,0.000031,0.0003
+v5-chunks,<frozen importlib._bootstrap_external>:_path_isabs,11,0.000019,0.000042,0.0003
+v5-chunks,_compiler.py:_compile_info,4,0.000019,0.000072,0.0003
+v5-chunks,<frozen importlib._bootstrap>:__new__,14,0.000018,0.000024,0.0003
+v5-chunks,<method 'disable' of '_lsprof.Profiler' objects>,1,0.000018,0.000018,0.0003
+v5-chunks,<frozen runpy>:_get_module_details,1,0.000018,0.013888,0.0003
+v5-chunks,_compiler.py:compile,4,0.000018,0.002071,0.0003
+v5-chunks,_compiler.py:_code,4,0.000017,0.000857,0.0003
+v5-chunks,<built-in method _warnings.warn>,1,0.000017,0.000057,0.0003
+v5-chunks,_parser.py:append,69,0.000017,0.000026,0.0003
+v5-chunks,_parser.py:parse,4,0.000017,0.001186,0.0003
+v5-chunks,<built-in method _imp.create_builtin>,2,0.000016,0.000016,0.0002
+v5-chunks,<method 'items' of 'dict' objects>,23,0.000016,0.000016,0.0002
+v5-chunks,<built-in method _imp.is_builtin>,12,0.000016,0.000016,0.0002
+v5-chunks,<frozen importlib._bootstrap_external>:_path_importer_cache,39,0.000016,0.000070,0.0002
+v5-chunks,_parser.py:__init__,70,0.000016,0.000010,0.0002
+v5-chunks,<built-in method builtins.dir>,1,0.000015,0.000015,0.0002
+v5-chunks,<built-in method builtins.getattr>,70,0.000015,0.000015,0.0002
+v5-chunks,<frozen importlib._bootstrap_external>:_get_cached,10,0.000014,0.000191,0.0002
+v5-chunks,<frozen importlib._bootstrap_external>:_relax_case,32,0.000014,0.000014,0.0002
+v5-chunks,<frozen importlib._bootstrap>:_call_with_frames_removed,26,0.000014,0.012553,0.0002
+v5-chunks,<frozen importlib._bootstrap_external>:_validate_timestamp_pyc,11,0.000014,0.000029,0.0002
+v5-chunks,<frozen importlib._bootstrap_external>:_path_is_mode_type,15,0.000013,0.000454,0.0002
+v5-chunks,<frozen importlib._bootstrap>:find_spec,22,0.000013,0.000036,0.0002
+v5-chunks,<built-in method nt._path_splitroot>,11,0.000013,0.000013,0.0002
+v5-chunks,<frozen importlib._bootstrap_external>:_check_name_wrapper,11,0.000012,0.000014,0.0002
+v5-chunks,_compiler.py:_simple,26,0.000012,0.000035,0.0002
+v5-chunks,<frozen importlib._bootstrap_external>:_path_isfile,14,0.000012,0.000456,0.0002
+v5-chunks,__init__.py:basicConfig,1,0.000012,0.000038,0.0002
+v5-chunks,_parser.py:opengroup,13,0.000011,0.000021,0.0002
+v5-chunks,<frozen importlib._bootstrap_external>:_fill_cache,1,0.000011,0.000092,0.0002
+v5-chunks,<method 'find' of 'bytearray' objects>,60,0.000011,0.000011,0.0002
+v5-chunks,<built-in method builtins.hasattr>,36,0.000011,0.000011,0.0002
+v5-chunks,<frozen importlib._bootstrap>:cb,12,0.000011,0.000017,0.0002
+v5-chunks,_compiler.py:_bytes_to_codes,2,0.000010,0.000015,0.0002
+v5-chunks,enum.py:__and__,4,0.000010,0.000025,0.0002
+v5-chunks,<frozen importlib._bootstrap>:remove,14,0.000010,0.000014,0.0002
+v5-chunks,<frozen importlib._bootstrap>:_new_module,10,0.000010,0.000010,0.0001
+v5-chunks,enum.py:_missing_,1,0.000010,0.000026,0.0001
+v5-chunks,<built-in method builtins.setattr>,43,0.000010,0.000010,0.0001
+v5-chunks,enum.py:__new__,5,0.000009,0.000035,0.0001
+v5-chunks,stats.py:StationStats,1,0.000009,0.000009,0.0001
+v5-chunks,<method 'rfind' of 'str' objects>,42,0.000009,0.000009,0.0001
+v5-chunks,<built-in method _imp.release_lock>,58,0.000009,0.000009,0.0001
+v5-chunks,threading.py:Thread,1,0.000008,0.000009,0.0001
+v5-chunks,<frozen importlib._bootstrap_external>:_path_hooks,1,0.000008,0.000055,0.0001
+v5-chunks,<method '__exit__' of '_thread.RLock' objects>,34,0.000008,0.000008,0.0001
+v5-chunks,string.py:__init_subclass__,1,0.000008,0.000860,0.0001
+v5-chunks,<frozen importlib._bootstrap_external>:path_stats,11,0.000008,0.000340,0.0001
+v5-chunks,<frozen runpy>:run_module,1,0.000008,6.512592,0.0001
+v5-chunks,<built-in method builtins.ord>,75,0.000008,0.000008,0.0001
+v5-chunks,<frozen importlib._bootstrap>:cached,21,0.000008,0.000199,0.0001
+v5-chunks,<method 'search' of 're.Pattern' objects>,2,0.000008,0.000008,0.0001
+v5-chunks,<method 'extend' of 'list' objects>,14,0.000008,0.000009,0.0001
+v5-chunks,<built-in method _imp.acquire_lock>,58,0.000008,0.000008,0.0001
+v5-chunks,<built-in method from_bytes>,33,0.000008,0.000008,0.0001
+v5-chunks,<built-in method fromkeys>,11,0.000008,0.000008,0.0001
+v5-chunks,enum.py:__call__,5,0.000007,0.000042,0.0001
+v5-chunks,enum.py:_get_value,15,0.000007,0.000011,0.0001
+v5-chunks,_parser.py:closegroup,13,0.000007,0.000065,0.0001
+v5-chunks,__init__.py:LoggerAdapter,1,0.000007,0.000008,0.0001
+v5-chunks,<method 'pop' of 'dict' objects>,28,0.000007,0.000007,0.0001
+v5-chunks,_compiler.py:_get_literal_prefix,3,0.000007,0.000010,0.0001
+v5-chunks,_parser.py:getuntil,4,0.000007,0.000010,0.0001
+v5-chunks,<frozen importlib._bootstrap>:parent,16,0.000007,0.000011,0.0001
+v5-chunks,_parser.py:__setitem__,27,0.000007,0.000008,0.0001
+v5-chunks,_parser.py:groups,34,0.000007,0.000010,0.0001
+v5-chunks,<built-in method __new__ of type object at 0x00007FFD039C48B0>,15,0.000007,0.000007,0.0001
+v5-chunks,<built-in method _sre.compile>,4,0.000006,0.000006,0.0001
+v5-chunks,<frozen importlib._bootstrap_external>:__init__,11,0.000006,0.000013,0.0001
+v5-chunks,<frozen importlib._bootstrap_external>:_path_abspath,11,0.000006,0.000048,0.0001
+v5-chunks,linecache.py:getlines,1,0.000006,0.000009,0.0001
+v5-chunks,traceback.py:StackSummary,1,0.000006,0.000006,0.0001
+v5-chunks,enum.py:__or__,1,0.000006,0.000045,0.0001
+v5-chunks,__init__.py:StreamHandler,1,0.000006,0.000006,0.0001
+v5-chunks,<built-in method builtins.__import__>,3,0.000006,0.013307,0.0001
+v5-chunks,<built-in method nt.fspath>,32,0.000006,0.000006,0.0001
+v5-chunks,<frozen importlib._bootstrap>:spec_from_loader,2,0.000005,0.000012,0.0001
+v5-chunks,__init__.py:Logger,1,0.000005,0.000005,0.0001
+v5-chunks,__init__.py:Handler,1,0.000005,0.000005,0.0001
+v5-chunks,<frozen importlib._bootstrap>:_requires_builtin_wrapper,2,0.000005,0.000005,0.0001
+v5-chunks,<built-in method _sre.unicode_iscased>,36,0.000005,0.000005,0.0001
+v5-chunks,weakref.py:__init__,1,0.000005,0.000009,0.0001
+v5-chunks,<built-in method _thread.get_ident>,28,0.000005,0.000005,0.0001
+v5-chunks,<frozen runpy>:_run_code,1,0.000005,6.498695,0.0001
+v5-chunks,traceback.py:FrameSummary,1,0.000005,0.000005,0.0001
+v5-chunks,<built-in method _sre.unicode_tolower>,40,0.000005,0.000005,0.0001
+v5-chunks,traceback.py:TracebackException,1,0.000005,0.000005,0.0001
+v5-chunks,<method 'replace' of 'str' objects>,13,0.000005,0.000005,0.0001
+v5-chunks,<built-in method _imp.find_frozen>,10,0.000004,0.000004,0.0001
+v5-chunks,_compiler.py:_combine_flags,15,0.000004,0.000004,0.0001
+v5-chunks,warnings.py:_formatwarnmsg_impl,1,0.000004,0.000016,0.0001
+v5-chunks,_parser.py:_parse_flags,2,0.000004,0.000005,0.0001
+v5-chunks,__init__.py:compile,4,0.000004,0.002147,0.0001
+v5-chunks,<built-in method _weakref._remove_dead_weakref>,14,0.000004,0.000004,0.0001
+v5-chunks,<method 'remove' of 'list' objects>,14,0.000004,0.000004,0.0001
+v5-chunks,<frozen zipimport>:__init__,1,0.000004,0.000020,0.0001
+v5-chunks,threading.py:Condition,1,0.000004,0.000004,0.0001
+v5-chunks,threading.py:RLock,4,0.000004,0.000004,0.0001
+v5-chunks,__init__.py:_addHandlerRef,2,0.000004,0.000005,0.0001
+v5-chunks,__init__.py:validate,2,0.000004,0.000012,0.0001
+v5-chunks,<method 'pop' of 'list' objects>,16,0.000004,0.000004,0.0001
+v5-chunks,<frozen importlib._bootstrap_external>:path_hook_for_FileFinder,1,0.000004,0.000026,0.0001
+v5-chunks,weakref.py:update,1,0.000004,0.000004,0.0001
+v5-chunks,__init__.py:Manager,1,0.000004,0.000004,0.0001
+v5-chunks,warnings.py:_showwarnmsg_impl,1,0.000004,0.000037,0.0001
+v5-chunks,<built-in method _imp._fix_co_filename>,11,0.000004,0.000004,0.0001
+v5-chunks,<method 'translate' of 'bytearray' objects>,6,0.000003,0.000003,0.0001
+v5-chunks,__init__.py:_clear_cache,1,0.000003,0.000004,0.0001
+v5-chunks,<built-in method _thread.allocate_lock>,12,0.000003,0.000003,0.0001
+v5-chunks,<method 'tolist' of 'memoryview' objects>,2,0.000003,0.000003,0.0000
+v5-chunks,enum.py:_iter_member_by_def_,3,0.000003,0.000014,0.0000
+v5-chunks,warnings.py:deprecated,1,0.000003,0.000003,0.0000
+v5-chunks,_compiler.py:_generate_overlap_table,2,0.000003,0.000003,0.0000
+v5-chunks,enum.py:_iter_member_by_value_,3,0.000003,0.000006,0.0000
+v5-chunks,threading.py:Barrier,1,0.000003,0.000003,0.0000
+v5-chunks,__init__.py:PercentStyle,1,0.000003,0.000535,0.0000
+v5-chunks,<frozen importlib._bootstrap>:_lock_unlock_module,2,0.000003,0.000026,0.0000
+v5-chunks,linecache.py:updatecache,1,0.000003,0.000003,0.0000
+v5-chunks,<method 'format' of 'str' objects>,1,0.000003,0.000003,0.0000
+v5-chunks,<built-in method sys.intern>,7,0.000003,0.000003,0.0000
+v5-chunks,_colorize.py:ANSIColors,1,0.000003,0.000003,0.0000
+v5-chunks,_compiler.py:isstring,8,0.000003,0.000003,0.0000
+v5-chunks,__init__.py:createLock,2,0.000003,0.000005,0.0000
+v5-chunks,__init__.py:StrFormatStyle,1,0.000003,0.000813,0.0000
+v5-chunks,threading.py:set,1,0.000003,0.000013,0.0000
+v5-chunks,string.py:Template,1,0.000003,0.000003,0.0000
+v5-chunks,__future__.py:_Feature,1,0.000003,0.000003,0.0000
+v5-chunks,warnings.py:_formatwarnmsg,1,0.000003,0.000019,0.0000
+v5-chunks,threading.py:Event,1,0.000003,0.000003,0.0000
+v5-chunks,<built-in method time.time_ns>,1,0.000003,0.000003,0.0000
+v5-chunks,_weakrefset.py:__init__,1,0.000003,0.000003,0.0000
+v5-chunks,linecache.py:getline,1,0.000003,0.000012,0.0000
+v5-chunks,<built-in method _winapi.LCMapStringEx>,1,0.000003,0.000003,0.0000
+v5-chunks,<method 'add' of 'set' objects>,11,0.000003,0.000003,0.0000
+v5-chunks,<frozen importlib._bootstrap>:create_module,2,0.000002,0.000020,0.0000
+v5-chunks,types.py:__getattr__,1,0.000002,0.000002,0.0000
+v5-chunks,__init__.py:Formatter,1,0.000002,0.000002,0.0000
+v5-chunks,<method 'isidentifier' of 'str' objects>,11,0.000002,0.000002,0.0000
+v5-chunks,threading.py:__exit__,1,0.000002,0.000003,0.0000
+v5-chunks,__future__.py:__init__,10,0.000002,0.000002,0.0000
+v5-chunks,<frozen ntpath>:normcase,1,0.000002,0.000006,0.0000
+v5-chunks,_parser.py:fix_flags,4,0.000002,0.000003,0.0000
+v5-chunks,threading.py:_is_owned,1,0.000002,0.000003,0.0000
+v5-chunks,__init__.py:_checkLevel,5,0.000002,0.000003,0.0000
+v5-chunks,__init__.py:Filter,1,0.000002,0.000002,0.0000
+v5-chunks,__init__.py:setLevel,1,0.000002,0.000007,0.0000
+v5-chunks,_parser.py:checkgroupname,4,0.000002,0.000003,0.0000
+v5-chunks,<frozen importlib._bootstrap_external>:get_filename,11,0.000002,0.000002,0.0000
+v5-chunks,enum.py:__get__,3,0.000002,0.000002,0.0000
+v5-chunks,warnings.py:catch_warnings,1,0.000002,0.000002,0.0000
+v5-chunks,threading.py:notify_all,1,0.000002,0.000006,0.0000
+v5-chunks,<frozen importlib.util>:find_spec,1,0.000002,0.000002,0.0000
+v5-chunks,_parser.py:seek,3,0.000002,0.000003,0.0000
+v5-chunks,threading.py:_RLock,1,0.000002,0.000002,0.0000
+v5-chunks,threading.py:_DummyThread,1,0.000002,0.000002,0.0000
+v5-chunks,enum.py:_iter_bits_lsb,3,0.000002,0.000002,0.0000
+v5-chunks,_compiler.py:_get_iscased,4,0.000002,0.000002,0.0000
+v5-chunks,warnings.py:__init__,1,0.000002,0.000002,0.0000
+v5-chunks,<method 'setter' of 'property' objects>,4,0.000002,0.000002,0.0000
+v5-chunks,<method '__contains__' of 'frozenset' objects>,7,0.000002,0.000002,0.0000
+v5-chunks,<frozen importlib._bootstrap>:has_location,12,0.000002,0.000002,0.0000
+v5-chunks,warnings.py:_showwarnmsg,1,0.000002,0.000038,0.0000
+v5-chunks,string.py:Formatter,1,0.000002,0.000002,0.0000
+v5-chunks,<built-in method _imp.exec_builtin>,2,0.000002,0.000002,0.0000
+v5-chunks,__init__.py:StringTemplateStyle,1,0.000001,0.000001,0.0000
+v5-chunks,threading.py:__enter__,1,0.000001,0.000002,0.0000
+v5-chunks,<frozen importlib._bootstrap>:exec_module,2,0.000001,0.000004,0.0000
+v5-chunks,__init__.py:escape,1,0.000001,0.000002,0.0000
+v5-chunks,__init__.py:_StderrHandler,1,0.000001,0.000001,0.0000
+v5-chunks,<method 'update' of 'dict' objects>,1,0.000001,0.000001,0.0000
+v5-chunks,<method 'lower' of 'str' objects>,7,0.000001,0.000001,0.0000
+v5-chunks,_weakrefset.py:add,1,0.000001,0.000002,0.0000
+v5-chunks,__init__.py:LogRecord,1,0.000001,0.000001,0.0000
+v5-chunks,__init__.py:FileHandler,1,0.000001,0.000001,0.0000
+v5-chunks,__init__.py:addHandler,1,0.000001,0.000002,0.0000
+v5-chunks,threading.py:BoundedSemaphore,1,0.000001,0.000001,0.0000
+v5-chunks,__init__.py:Filterer,1,0.000001,0.000001,0.0000
+v5-chunks,threading.py:_make_invoke_excepthook,1,0.000001,0.000001,0.0000
+v5-chunks,traceback.py:_ExceptionPrintContext,1,0.000001,0.000001,0.0000
+v5-chunks,<method 'partition' of 'str' objects>,4,0.000001,0.000001,0.0000
+v5-chunks,<frozen importlib._bootstrap_external>:create_module,10,0.000001,0.000001,0.0000
+v5-chunks,__init__.py:NullHandler,1,0.000001,0.000001,0.0000
+v5-chunks,threading.py:Timer,1,0.000001,0.000001,0.0000
+v5-chunks,threading.py:Semaphore,1,0.000001,0.000001,0.0000
+v5-chunks,<method 'translate' of 'str' objects>,1,0.000001,0.000001,0.0000
+v5-chunks,<built-in method builtins.any>,4,0.000001,0.000001,0.0000
+v5-chunks,<frozen importlib._bootstrap>:_handle_fromlist,1,0.000001,0.000001,0.0000
+v5-chunks,__init__.py:BufferingFormatter,1,0.000001,0.000001,0.0000
+v5-chunks,threading.py:notify,1,0.000001,0.000004,0.0000
+v5-chunks,warnings.py:WarningMessage,1,0.000001,0.000001,0.0000
+v5-chunks,threading.py:_set_native_id,1,0.000001,0.000001,0.0000
+v5-chunks,<method 'cast' of 'memoryview' objects>,2,0.000001,0.000001,0.0000
+v5-chunks,__init__.py:PlaceHolder,1,0.000001,0.000001,0.0000
+v5-chunks,threading.py:_DeleteDummyThreadOnDel,1,0.000001,0.000001,0.0000
+v5-chunks,<built-in method _sre.ascii_tolower>,4,0.000001,0.000001,0.0000
+v5-chunks,<method 'setdefault' of 'dict' objects>,1,0.000001,0.000001,0.0000
+v5-chunks,<frozen importlib._bootstrap_external>:_path_isdir,1,0.000001,0.000010,0.0000
+v5-chunks,warnings.py:_OptionError,1,0.000001,0.000001,0.0000
+v5-chunks,<lambda>,2,0.000001,0.000001,0.0000
+v5-chunks,_compiler.py:_get_charset_prefix,1,0.000001,0.000001,0.0000
+v5-chunks,traceback.py:_Sentinel,1,0.000001,0.000001,0.0000
+v5-chunks,__init__.py:RootLogger,1,0.000001,0.000001,0.0000
+v5-chunks,<built-in method _sre.ascii_iscased>,4,0.000001,0.000001,0.0000
+v5-chunks,<built-in method _thread._make_thread_handle>,1,0.000001,0.000001,0.0000
+v5-chunks,enum.py:value,3,0.000001,0.000001,0.0000
+v5-chunks,__init__.py:disable,1,0.000001,0.000001,0.0000
+v5-chunks,threading.py:_MainThread,1,0.000001,0.000001,0.0000
+v5-chunks,<built-in method atexit.register>,1,0.000001,0.000001,0.0000
+v5-chunks,<method 'acquire' of '_thread.lock' objects>,1,0.000001,0.000001,0.0000
+v5-chunks,<method '__enter__' of '_thread.lock' objects>,1,0.000001,0.000001,0.0000
+v5-chunks,warnings.py:_processoptions,1,0.000000,0.000000,0.0000
+v5-chunks,threading.py:BrokenBarrierError,1,0.000000,0.000000,0.0000
+v5-chunks,<built-in method _thread.get_native_id>,1,0.000000,0.000000,0.0000
+v5-chunks,<built-in method sys._getframemodulename>,1,0.000000,0.000000,0.0000
+v5-chunks,<frozen importlib._bootstrap>:is_package,2,0.000000,0.000000,0.0000
+v5-chunks,__init__.py:setFormatter,1,0.000000,0.000000,0.0000
+v5-chunks,<method '__exit__' of '_thread.lock' objects>,1,0.000000,0.000000,0.0000
+v5-chunks,<built-in method _thread._get_main_thread_ident>,1,0.000000,0.000000,0.0000
+v5-chunks,<method 'values' of 'dict' objects>,1,0.000000,0.000000,0.0000
+v5-chunks,<built-in method builtins.issubclass>,1,0.000000,0.000000,0.0000
+v5-chunks,__init__.py:_register_at_fork_reinit_lock,2,0.000000,0.000000,0.0000
+v5-chunks,<method '__init_subclass__' of 'object' objects>,1,0.000000,0.000000,0.0000
+v5-chunks,<method 'clear' of 'dict' objects>,1,0.000000,0.000000,0.0000
