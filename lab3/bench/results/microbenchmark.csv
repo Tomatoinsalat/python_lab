@@ -1,0 +1,106 @@
+method,scenario,repeat,ns_per_op,ns_raw
+только цикл + dict.get,dict_lookup_update,1,22.946,22.946
+только цикл + dict.get,dict_lookup_update,2,22.940,22.940
+только цикл + dict.get,dict_lookup_update,3,23.003,23.003
+только цикл + dict.get,dict_lookup_update,4,22.962,22.962
+только цикл + dict.get,dict_lookup_update,5,22.993,22.993
+только цикл + dict.get,dict_lookup_update,6,22.976,22.976
+только цикл + dict.get,dict_lookup_update,7,22.921,22.921
+"list [min, sum, max, cnt]",dict_lookup_update,1,120.494,120.494
+"list [min, sum, max, cnt]",dict_lookup_update,2,120.589,120.589
+"list [min, sum, max, cnt]",dict_lookup_update,3,120.480,120.480
+"list [min, sum, max, cnt]",dict_lookup_update,4,120.702,120.702
+"list [min, sum, max, cnt]",dict_lookup_update,5,121.064,121.064
+"list [min, sum, max, cnt]",dict_lookup_update,6,121.028,121.028
+"list [min, sum, max, cnt]",dict_lookup_update,7,121.264,121.264
+"list [min, sum, max, cnt]",pure_update,1,75.544,81.036
+"list [min, sum, max, cnt]",pure_update,2,75.774,81.266
+"list [min, sum, max, cnt]",pure_update,3,75.824,81.316
+"list [min, sum, max, cnt]",pure_update,4,75.875,81.367
+"list [min, sum, max, cnt]",pure_update,5,75.869,81.361
+"list [min, sum, max, cnt]",pure_update,6,75.409,80.901
+"list [min, sum, max, cnt]",pure_update,7,75.666,81.158
+"dict {'min','max','sum','count'}",dict_lookup_update,1,164.902,164.902
+"dict {'min','max','sum','count'}",dict_lookup_update,2,165.072,165.072
+"dict {'min','max','sum','count'}",dict_lookup_update,3,165.416,165.416
+"dict {'min','max','sum','count'}",dict_lookup_update,4,165.588,165.588
+"dict {'min','max','sum','count'}",dict_lookup_update,5,165.903,165.903
+"dict {'min','max','sum','count'}",dict_lookup_update,6,166.530,166.530
+"dict {'min','max','sum','count'}",dict_lookup_update,7,165.788,165.788
+"dict {'min','max','sum','count'}",pure_update,1,112.207,117.699
+"dict {'min','max','sum','count'}",pure_update,2,111.327,116.819
+"dict {'min','max','sum','count'}",pure_update,3,110.753,116.245
+"dict {'min','max','sum','count'}",pure_update,4,110.579,116.071
+"dict {'min','max','sum','count'}",pure_update,5,110.789,116.281
+"dict {'min','max','sum','count'}",pure_update,6,111.484,116.976
+"dict {'min','max','sum','count'}",pure_update,7,111.737,117.229
+"StationStats (inline, без вызова)",dict_lookup_update,1,106.696,106.696
+"StationStats (inline, без вызова)",dict_lookup_update,2,106.492,106.492
+"StationStats (inline, без вызова)",dict_lookup_update,3,105.829,105.829
+"StationStats (inline, без вызова)",dict_lookup_update,4,106.021,106.021
+"StationStats (inline, без вызова)",dict_lookup_update,5,106.264,106.264
+"StationStats (inline, без вызова)",dict_lookup_update,6,106.106,106.106
+"StationStats (inline, без вызова)",dict_lookup_update,7,106.544,106.544
+"StationStats (inline, без вызова)",pure_update,1,61.323,66.815
+"StationStats (inline, без вызова)",pure_update,2,60.666,66.158
+"StationStats (inline, без вызова)",pure_update,3,60.711,66.203
+"StationStats (inline, без вызова)",pure_update,4,60.683,66.175
+"StationStats (inline, без вызова)",pure_update,5,60.856,66.348
+"StationStats (inline, без вызова)",pure_update,6,61.307,66.799
+"StationStats (inline, без вызова)",pure_update,7,61.584,67.076
+"StationStats (no __slots__, v2)",dict_lookup_update,1,130.669,130.669
+"StationStats (no __slots__, v2)",dict_lookup_update,2,130.669,130.669
+"StationStats (no __slots__, v2)",dict_lookup_update,3,130.819,130.819
+"StationStats (no __slots__, v2)",dict_lookup_update,4,130.883,130.883
+"StationStats (no __slots__, v2)",dict_lookup_update,5,130.926,130.926
+"StationStats (no __slots__, v2)",dict_lookup_update,6,130.698,130.698
+"StationStats (no __slots__, v2)",dict_lookup_update,7,130.458,130.458
+"StationStats (no __slots__, v2)",pure_update,1,84.568,90.060
+"StationStats (no __slots__, v2)",pure_update,2,83.563,89.055
+"StationStats (no __slots__, v2)",pure_update,3,83.699,89.192
+"StationStats (no __slots__, v2)",pure_update,4,83.497,88.989
+"StationStats (no __slots__, v2)",pure_update,5,83.376,88.868
+"StationStats (no __slots__, v2)",pure_update,6,84.528,90.020
+"StationStats (no __slots__, v2)",pure_update,7,84.605,90.097
+"StationStats (__slots__, v3)",dict_lookup_update,1,126.683,126.683
+"StationStats (__slots__, v3)",dict_lookup_update,2,126.925,126.925
+"StationStats (__slots__, v3)",dict_lookup_update,3,126.846,126.846
+"StationStats (__slots__, v3)",dict_lookup_update,4,126.717,126.717
+"StationStats (__slots__, v3)",dict_lookup_update,5,126.486,126.486
+"StationStats (__slots__, v3)",dict_lookup_update,6,126.847,126.847
+"StationStats (__slots__, v3)",dict_lookup_update,7,126.954,126.954
+"StationStats (__slots__, v3)",pure_update,1,81.248,86.740
+"StationStats (__slots__, v3)",pure_update,2,80.278,85.770
+"StationStats (__slots__, v3)",pure_update,3,80.333,85.825
+"StationStats (__slots__, v3)",pure_update,4,80.153,85.645
+"StationStats (__slots__, v3)",pure_update,5,80.216,85.708
+"StationStats (__slots__, v3)",pure_update,6,81.420,86.912
+"StationStats (__slots__, v3)",pure_update,7,81.395,86.887
+dataclass,dict_lookup_update,1,129.869,129.869
+dataclass,dict_lookup_update,2,129.187,129.187
+dataclass,dict_lookup_update,3,129.728,129.728
+dataclass,dict_lookup_update,4,129.206,129.206
+dataclass,dict_lookup_update,5,130.556,130.556
+dataclass,dict_lookup_update,6,129.291,129.291
+dataclass,dict_lookup_update,7,129.804,129.804
+dataclass,pure_update,1,83.315,88.807
+dataclass,pure_update,2,83.473,88.965
+dataclass,pure_update,3,83.474,88.966
+dataclass,pure_update,4,83.468,88.960
+dataclass,pure_update,5,83.487,88.979
+dataclass,pure_update,6,83.488,88.980
+dataclass,pure_update,7,83.476,88.968
+dataclass(slots=True),dict_lookup_update,1,127.095,127.095
+dataclass(slots=True),dict_lookup_update,2,127.268,127.268
+dataclass(slots=True),dict_lookup_update,3,127.419,127.419
+dataclass(slots=True),dict_lookup_update,4,127.632,127.632
+dataclass(slots=True),dict_lookup_update,5,127.503,127.503
+dataclass(slots=True),dict_lookup_update,6,127.323,127.323
+dataclass(slots=True),dict_lookup_update,7,127.450,127.450
+dataclass(slots=True),pure_update,1,82.290,87.782
+dataclass(slots=True),pure_update,2,81.073,86.565
+dataclass(slots=True),pure_update,3,83.495,88.987
+dataclass(slots=True),pure_update,4,81.051,86.544
+dataclass(slots=True),pure_update,5,83.339,88.831
+dataclass(slots=True),pure_update,6,80.246,85.738
+dataclass(slots=True),pure_update,7,82.215,87.707

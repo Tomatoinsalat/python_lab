@@ -1,0 +1,26 @@
+variant,description,run,wall_s,cpu_user_s,cpu_sys_s,peak_rss_bytes
+v5_baseline_8mb,readlines(8MB) + split + temp_map (база v5),1,3.009897,2.734375,0.218750,107921408
+v5_baseline_8mb,readlines(8MB) + split + temp_map (база v5),2,3.023689,2.640625,0.296875,107220992
+v5_baseline_8mb,readlines(8MB) + split + temp_map (база v5),3,2.999737,2.703125,0.250000,104476672
+v5_baseline_8mb,readlines(8MB) + split + temp_map (база v5),4,3.014154,2.671875,0.296875,105967616
+v5_baseline_8mb,readlines(8MB) + split + temp_map (база v5),5,3.064131,2.843750,0.156250,108040192
+v5_float,readlines(8MB) + split + float() вместо temp_map,1,4.024632,3.640625,0.312500,121368576
+v5_float,readlines(8MB) + split + float() вместо temp_map,2,3.992246,3.765625,0.234375,120053760
+v5_float,readlines(8MB) + split + float() вместо temp_map,3,4.012218,3.718750,0.250000,119726080
+v5_float,readlines(8MB) + split + float() вместо temp_map,4,3.981526,3.656250,0.281250,118845440
+v5_float,readlines(8MB) + split + float() вместо temp_map,5,4.034834,3.781250,0.187500,119971840
+v5_partition,readlines(8MB) + partition(b';') вместо split,1,2.955472,2.703125,0.171875,108441600
+v5_partition,readlines(8MB) + partition(b';') вместо split,2,2.945962,2.656250,0.250000,107511808
+v5_partition,readlines(8MB) + partition(b';') вместо split,3,3.083488,2.781250,0.265625,108781568
+v5_partition,readlines(8MB) + partition(b';') вместо split,4,2.980274,2.640625,0.296875,102887424
+v5_partition,readlines(8MB) + partition(b';') вместо split,5,2.886550,2.468750,0.359375,107487232
+v5_int_tenths,readlines(8MB) + split + целые десятые вместо float,1,3.244523,2.890625,0.296875,108912640
+v5_int_tenths,readlines(8MB) + split + целые десятые вместо float,2,3.212100,2.937500,0.234375,107642880
+v5_int_tenths,readlines(8MB) + split + целые десятые вместо float,3,3.177220,2.859375,0.265625,106844160
+v5_int_tenths,readlines(8MB) + split + целые десятые вместо float,4,3.189790,2.828125,0.312500,107896832
+v5_int_tenths,readlines(8MB) + split + целые десятые вместо float,5,3.186692,2.906250,0.250000,107171840
+v5_mmap_lines,mmap + splitlines(8MB) + split + temp_map,1,3.270015,2.968750,0.250000,208453632
+v5_mmap_lines,mmap + splitlines(8MB) + split + temp_map,2,3.145010,2.750000,0.359375,208666624
+v5_mmap_lines,mmap + splitlines(8MB) + split + temp_map,3,3.127867,2.812500,0.296875,209428480
+v5_mmap_lines,mmap + splitlines(8MB) + split + temp_map,4,3.161944,2.812500,0.296875,208539648
+v5_mmap_lines,mmap + splitlines(8MB) + split + temp_map,5,3.114711,2.765625,0.312500,210124800
